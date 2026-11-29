@@ -22,8 +22,15 @@ def verify():
     assert len(list(ROOT.glob('FC[0-9][0-9]-*.md')))==20
     baseline=json.loads((ROOT/'publishing/content-baseline.json').read_text())
     corrections=json.loads((ROOT/'publishing/image-path-corrections.json').read_text())
+    editorial=json.loads((ROOT/'publishing/editorial-review.json').read_text())
+    assert editorial['status']=='complete'
+    current={x['article']:x['finalSha256'] for x in editorial['items']}
+    assert len(current)==20
     for name,sha in baseline.items():
         data=(ROOT/corrections.get(name,name)).read_bytes()
+        if name in current:
+            assert hashlib.sha256(data).hexdigest()==current[name],f'Article changed after editorial review: {name}'
+            continue
         if name.endswith('.md'):
             text=data.decode()
             for old,new in corrections.items():text=text.replace(new,old)
@@ -58,5 +65,5 @@ def verify():
         assert all(int(x)<n for x in re.findall(r'第 (\d+) 篇',reading))
         result.append(dict(id=c['id'],article=article.name,config=p.name,title=c['title'],descriptionChars=len(c['description']),titleChars=len(c['title']),tags=c['tags'],categoryNames=c['categoryNames'],cover=c['cover'],images=imgs,dimensions=sizes,codeBlocks=code_count,ready=True))
     assert sum(x['codeBlocks'] for x in result)==43
-    return dict(scope='local-only',articles=20,configs=20,covers=20,inlineImages=40,codeBlocks=43,verifiedBaselineFiles=len(baseline),onlyBodyChanges='five image extension corrections; all image bytes unchanged',readyCount=20,remoteVerified=False,items=result)
+    return dict(scope='local-only',articles=20,configs=20,covers=20,inlineImages=40,codeBlocks=43,verifiedBaselineFiles=len(baseline),onlyBodyChanges='reviewed editorial merge of 20 articles; code, links and endings preserved; all image bytes unchanged',readyCount=20,remoteVerified=False,items=result)
 if __name__=='__main__':print(json.dumps(verify(),ensure_ascii=False,indent=2))
