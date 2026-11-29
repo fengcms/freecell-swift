@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "FC07",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战 07｜使用 Swift 计算稳定牌桌布局与命中区域",
+  "description": "分析 Swift 牌桌布局如何在窗口变化和长牌列出现时保持稳定。将牌宽与叠放间距分开计算，让绘制、命中、拖放和动画共用几何模型，并结合边界样例说明数学上放得下与玩家实际点得到为何需要分别验证。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "界面布局",
+    "命中检测",
+    "游戏开发"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/covers/FC07-cover.png",
+  "ready": true
+}

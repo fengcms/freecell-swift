@@ -1,0 +1,482 @@
+[
+  {
+    "article": "FC01-项目范围与验收.md",
+    "images": [
+      "images/covers/FC01-cover.png",
+      "images/inline/FC01-figure-01.jpg",
+      "images/inline/FC01-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        2948,
+        2120
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "120bf663c393fe85f6c4de7ce2c8832510ac698aeab125c2cd0bba0415700be8"
+  },
+  {
+    "article": "FC02-SwiftUI与AppKit分工.md",
+    "images": [
+      "images/covers/FC02-cover.png",
+      "images/inline/FC02-figure-01.png",
+      "images/inline/FC02-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "626d918e4c6021056f696a63e1aeb9fa6078c9c2e932f4cc5c3cba1f1b33ed9c"
+  },
+  {
+    "article": "FC03-确定性发牌与版本.md",
+    "images": [
+      "images/covers/FC03-cover.png",
+      "images/inline/FC03-figure-01.png",
+      "images/inline/FC03-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "87dfd1ca5efa00b2a38c8eae7e8006c9ebddddd8eedd53395982c059d42056aa"
+  },
+  {
+    "article": "FC04-整组移动的递归证明.md",
+    "images": [
+      "images/covers/FC04-cover.png",
+      "images/inline/FC04-figure-01.png",
+      "images/inline/FC04-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "7aaa13751c1b3a09e0059702078aebdd9ea7a9d1077b8d38ac77dfa65cb1fb32"
+  },
+  {
+    "article": "FC05-自动移牌收牌与提示.md",
+    "images": [
+      "images/covers/FC05-cover.png",
+      "images/inline/FC05-figure-01.png",
+      "images/inline/FC05-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "cbda6fbaf05cf3a540cbde31fcc0378b3b67bb1acec9735adc145a3e11c3eaf7"
+  },
+  {
+    "article": "FC06-牌面素材与加工.md",
+    "images": [
+      "images/covers/FC06-cover.png",
+      "images/inline/FC06-figure-01.png",
+      "images/inline/FC06-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1180,
+        700
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "18e891d2dc5c7d0df80f2d73d779fd8274c3c989cc07de78f856d2b981be834b"
+  },
+  {
+    "article": "FC07-稳定牌桌布局.md",
+    "images": [
+      "images/covers/FC07-cover.png",
+      "images/inline/FC07-figure-01.png",
+      "images/inline/FC07-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "0c75354de576eee9011a4900d1d67ce4b5b178aea027b68846a2a83a33f5c727"
+  },
+  {
+    "article": "FC08-鼠标输入时序.md",
+    "images": [
+      "images/covers/FC08-cover.png",
+      "images/inline/FC08-figure-01.png",
+      "images/inline/FC08-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "68c39ce0677040b1d3c1c4625899540ba7d5a8185539cbd67638997bcb06d68f"
+  },
+  {
+    "article": "FC09-动画与胜利状态.md",
+    "images": [
+      "images/covers/FC09-cover.png",
+      "images/inline/FC09-figure-01.png",
+      "images/inline/FC09-figure-02.jpg"
+    ],
+    "dimensions": [
+      [
+        1671,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        2948,
+        2120
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "e526c72fc46ea62954a232ecc38a28343f94bfab3df474f6c17d03ed8a574278"
+  },
+  {
+    "article": "FC10-撤销重做与事务.md",
+    "images": [
+      "images/covers/FC10-cover.png",
+      "images/inline/FC10-figure-01.png",
+      "images/inline/FC10-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "492c9adadc84a027377e682447022b1d257b1139b85c345c67db8fa80fc59a8f"
+  },
+  {
+    "article": "FC11-自动存档与坏档保护.md",
+    "images": [
+      "images/covers/FC11-cover.png",
+      "images/inline/FC11-figure-01.png",
+      "images/inline/FC11-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "891a8ec7cdfe6a9477b34250de95a72542c83c81df3b2bf69c0fc69ae2a6e6af"
+  },
+  {
+    "article": "FC12-原生设置与声音.md",
+    "images": [
+      "images/covers/FC12-cover.png",
+      "images/inline/FC12-figure-01.jpg",
+      "images/inline/FC12-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1160,
+        1424
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "9567196b52b8675abd191f336f0df390be1ce4a86b3892aa79d84c773388fc3d"
+  },
+  {
+    "article": "FC13-九语言与RTL.md",
+    "images": [
+      "images/covers/FC13-cover.png",
+      "images/inline/FC13-figure-01.png",
+      "images/inline/FC13-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1671,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "345fc96e226a90418be3673e5f9e4b7e833c84daf3e4525988516f0c5b905962"
+  },
+  {
+    "article": "FC14-牌局身份与统计口径.md",
+    "images": [
+      "images/covers/FC14-cover.png",
+      "images/inline/FC14-figure-01.jpg",
+      "images/inline/FC14-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1800,
+        1464
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "937125e840d8c1b2ce2881880e14ed9cd7c9063a78f108dafdbc716fd1b8946e"
+  },
+  {
+    "article": "FC15-统计导入与恢复.md",
+    "images": [
+      "images/covers/FC15-cover.png",
+      "images/inline/FC15-figure-01.png",
+      "images/inline/FC15-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "590b119b23f6093cca14254b456313ae0ed478ee7810ad1e772f1e4111fe9856"
+  },
+  {
+    "article": "FC16-计时自然日与时区.md",
+    "images": [
+      "images/covers/FC16-cover.png",
+      "images/inline/FC16-figure-01.jpg",
+      "images/inline/FC16-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        2948,
+        2120
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "452fc1636413c82721769a38a824fb3ab86bea14758ee3660909d75b3e13e455"
+  },
+  {
+    "article": "FC17-游戏验证策略.md",
+    "images": [
+      "images/covers/FC17-cover.png",
+      "images/inline/FC17-figure-01.png",
+      "images/inline/FC17-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "f3ba006454a75f3c30955c0e9fa32c3c8748129bb19e7053288533e51f30ef35"
+  },
+  {
+    "article": "FC18-代码审查与复现.md",
+    "images": [
+      "images/covers/FC18-cover.png",
+      "images/inline/FC18-figure-01.png",
+      "images/inline/FC18-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "a0525d1c46c6545f7d03c8a4f35e0092b0786231df18497ee0a35bcd7aeff409"
+  },
+  {
+    "article": "FC19-应用打包与发行.md",
+    "images": [
+      "images/covers/FC19-cover.png",
+      "images/inline/FC19-figure-01.png",
+      "images/inline/FC19-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1671,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "6c9b0f77a4516eae2ab9b7a7d0cadab3800e0e7d1639c34ea8f52e67ed48fef7"
+  },
+  {
+    "article": "FC20-项目复盘.md",
+    "images": [
+      "images/covers/FC20-cover.png",
+      "images/inline/FC20-figure-01.png",
+      "images/inline/FC20-figure-02.png"
+    ],
+    "dimensions": [
+      [
+        1672,
+        941
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1600,
+        900
+      ]
+    ],
+    "body_unchanged": true,
+    "body_sha256": "42005ce94e84e0444bdb5f10b716d0b3b620722f65486ddca6a89781f3909da4"
+  }
+]

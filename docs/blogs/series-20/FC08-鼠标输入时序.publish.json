@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "FC08",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战 08｜AppKit 鼠标事件处理，解决单击、双击与拖动冲突",
+  "description": "从 AppKit 自绘牌桌的鼠标事件出发，分析单击、双击和拖动的时序冲突。结合第二下长按案例，说明完整双击时间窗、延迟单击取消与局面版本校验如何配合，避免一次手势重复提交或旧输入作用于新牌局。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "AppKit",
+    "鼠标事件",
+    "状态管理"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/covers/FC08-cover.png",
+  "ready": true
+}

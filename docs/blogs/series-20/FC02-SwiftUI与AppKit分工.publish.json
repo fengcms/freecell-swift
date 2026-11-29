@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "FC02",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战 02｜SwiftUI 与 AppKit 混合开发，如何划分职责",
+  "description": "围绕一次纸牌移动，分析 SwiftUI 与 AppKit 混合应用的职责划分。介绍规则核心、呈现模型和应用层的依赖方向，以及 GameSession 如何协调输入、历史、动画与保存，让界面实现变化时仍能复用同一套游戏规则。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "SwiftUI",
+    "AppKit",
+    "软件架构"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/covers/FC02-cover.png",
+  "ready": true
+}

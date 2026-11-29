@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "FC11",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战 11｜使用 Swift Actor 实现自动存档与坏档保护",
+  "description": "分析 Swift Actor 自动存档的写入顺序与坏档保护。通过不可变快照、修订号、原子写入和退出保存，说明旧请求如何被拒绝，以及坏档备份失败时为何必须阻断覆盖；同时保留跨进程、独立统计文件和测试隔离的边界。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "Swift并发",
+    "Actor",
+    "数据持久化"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/covers/FC11-cover.png",
+  "ready": true
+}

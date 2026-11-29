@@ -1,0 +1,307 @@
+{
+  "commit": "7732b5f82f2ea50b805a66366c1a9b1bcc9ef246",
+  "method": "与固定提交源码比较，忽略排版空白；GitHub 提交树核对目标路径",
+  "snippets": [
+    {
+      "article": "FC01-项目范围与验收.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/GameState.swift",
+      "line": 23,
+      "lines": 6
+    },
+    {
+      "article": "FC01-项目范围与验收.md",
+      "language": "swift",
+      "source": "Tests/FreeCellCoreTests/RulesTests.swift",
+      "line": 20,
+      "lines": 14
+    },
+    {
+      "article": "FC02-SwiftUI与AppKit分工.md",
+      "language": "swift",
+      "source": "Package.swift",
+      "line": 4,
+      "lines": 13
+    },
+    {
+      "article": "FC02-SwiftUI与AppKit分工.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameSession.swift",
+      "line": 247,
+      "lines": 9
+    },
+    {
+      "article": "FC03-确定性发牌与版本.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/GameState.swift",
+      "line": 32,
+      "lines": 6
+    },
+    {
+      "article": "FC03-确定性发牌与版本.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/GameState.swift",
+      "line": 57,
+      "lines": 3
+    },
+    {
+      "article": "FC04-整组移动的递归证明.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/Rules.swift",
+      "line": 8,
+      "lines": 4
+    },
+    {
+      "article": "FC04-整组移动的递归证明.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/Rules.swift",
+      "line": 16,
+      "lines": 7
+    },
+    {
+      "article": "FC04-整组移动的递归证明.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/Rules.swift",
+      "line": 208,
+      "lines": 18
+    },
+    {
+      "article": "FC05-自动移牌收牌与提示.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/Rules.swift",
+      "line": 145,
+      "lines": 12
+    },
+    {
+      "article": "FC05-自动移牌收牌与提示.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/Rules.swift",
+      "line": 159,
+      "lines": 8
+    },
+    {
+      "article": "FC06-牌面素材与加工.md",
+      "language": "javascript",
+      "source": "scripts/generate-cards.cjs",
+      "line": 7,
+      "lines": 4
+    },
+    {
+      "article": "FC06-牌面素材与加工.md",
+      "language": "javascript",
+      "source": "scripts/generate-cards.cjs",
+      "line": 17,
+      "lines": 8
+    },
+    {
+      "article": "FC07-稳定牌桌布局.md",
+      "language": "swift",
+      "source": "Sources/FreeCellPresentation/BoardLayout.swift",
+      "line": 26,
+      "lines": 5
+    },
+    {
+      "article": "FC07-稳定牌桌布局.md",
+      "language": "swift",
+      "source": "Sources/FreeCellPresentation/BoardLayout.swift",
+      "line": 40,
+      "lines": 3
+    },
+    {
+      "article": "FC08-鼠标输入时序.md",
+      "language": "swift",
+      "source": "Sources/FreeCellPresentation/ClickTiming.swift",
+      "line": 5,
+      "lines": 8
+    },
+    {
+      "article": "FC08-鼠标输入时序.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameBoard.swift",
+      "line": 353,
+      "lines": 7
+    },
+    {
+      "article": "FC09-动画与胜利状态.md",
+      "language": "swift",
+      "source": "Sources/FreeCellPresentation/BoardMotion.swift",
+      "line": 27,
+      "lines": 11
+    },
+    {
+      "article": "FC09-动画与胜利状态.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameBoard.swift",
+      "line": 139,
+      "lines": 8
+    },
+    {
+      "article": "FC10-撤销重做与事务.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/GameArchive.swift",
+      "line": 54,
+      "lines": 6
+    },
+    {
+      "article": "FC10-撤销重做与事务.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/GameArchive.swift",
+      "line": 89,
+      "lines": 2
+    },
+    {
+      "article": "FC11-自动存档与坏档保护.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameSession.swift",
+      "line": 8,
+      "lines": 10
+    },
+    {
+      "article": "FC11-自动存档与坏档保护.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameSession.swift",
+      "line": 91,
+      "lines": 3
+    },
+    {
+      "article": "FC11-自动存档与坏档保护.md",
+      "language": "swift",
+      "source": "Tests/SessionChecks/SessionChecks.swift",
+      "line": 34,
+      "lines": 3
+    },
+    {
+      "article": "FC12-原生设置与声音.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/AppSettings.swift",
+      "line": 13,
+      "lines": 7
+    },
+    {
+      "article": "FC12-原生设置与声音.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameAudio.swift",
+      "line": 25,
+      "lines": 6
+    },
+    {
+      "article": "FC13-九语言与RTL.md",
+      "language": "swift",
+      "source": "Sources/FreeCellPresentation/GameLanguage.swift",
+      "line": 21,
+      "lines": 20
+    },
+    {
+      "article": "FC13-九语言与RTL.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/Localization.swift",
+      "line": 23,
+      "lines": 5
+    },
+    {
+      "article": "FC14-牌局身份与统计口径.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/StatisticsModels.swift",
+      "line": 16,
+      "lines": 7
+    },
+    {
+      "article": "FC14-牌局身份与统计口径.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/StatisticsStore.swift",
+      "line": 105,
+      "lines": 2
+    },
+    {
+      "article": "FC15-统计导入与恢复.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/StatisticsStore.swift",
+      "line": 142,
+      "lines": 7
+    },
+    {
+      "article": "FC15-统计导入与恢复.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/StatisticsStore.swift",
+      "line": 191,
+      "lines": 5
+    },
+    {
+      "article": "FC16-计时自然日与时区.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameSession.swift",
+      "line": 119,
+      "lines": 18
+    },
+    {
+      "article": "FC16-计时自然日与时区.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/StatisticsModels.swift",
+      "line": 109,
+      "lines": 5
+    },
+    {
+      "article": "FC17-游戏验证策略.md",
+      "language": "swift",
+      "source": "Tests/FreeCellCoreTests/BoardLayoutChecks.swift",
+      "line": 75,
+      "lines": 6
+    },
+    {
+      "article": "FC17-游戏验证策略.md",
+      "language": "swift",
+      "source": "Tests/FreeCellCoreTests/CheckRunner.swift",
+      "line": 15,
+      "lines": 8
+    },
+    {
+      "article": "FC17-游戏验证策略.md",
+      "language": "sh",
+      "source": "README.md",
+      "line": 46,
+      "lines": 1
+    },
+    {
+      "article": "FC18-代码审查与复现.md",
+      "language": "swift",
+      "source": "Sources/FreeCellPresentation/ClickTiming.swift",
+      "line": 5,
+      "lines": 4
+    },
+    {
+      "article": "FC18-代码审查与复现.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameBoard.swift",
+      "line": 299,
+      "lines": 12
+    },
+    {
+      "article": "FC19-应用打包与发行.md",
+      "language": "sh",
+      "source": "scripts/build-app.sh",
+      "line": 9,
+      "lines": 5
+    },
+    {
+      "article": "FC19-应用打包与发行.md",
+      "language": "sh",
+      "source": "scripts/package-release.sh",
+      "line": 17,
+      "lines": 6
+    },
+    {
+      "article": "FC20-项目复盘.md",
+      "language": "swift",
+      "source": "Sources/FreeCellCore/Rules.swift",
+      "line": 12,
+      "lines": 3
+    },
+    {
+      "article": "FC20-项目复盘.md",
+      "language": "swift",
+      "source": "Sources/FreeCellApp/GameSession.swift",
+      "line": 290,
+      "lines": 4
+    }
+  ]
+}

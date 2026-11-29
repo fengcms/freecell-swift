@@ -1,0 +1,834 @@
+{
+  "scope": "local-only",
+  "articles": 20,
+  "configs": 20,
+  "covers": 20,
+  "inlineImages": 40,
+  "codeBlocks": 43,
+  "verifiedBaselineFiles": 80,
+  "onlyBodyChanges": "five image extension corrections; all image bytes unchanged",
+  "readyCount": 20,
+  "remoteVerified": false,
+  "items": [
+    {
+      "id": "FC01",
+      "article": "FC01-项目范围与验收.md",
+      "config": "FC01-项目范围与验收.publish.json",
+      "title": "Swift macOS 开发实战 01｜用 Swift 开发空当接龙，如何定义范围与验收",
+      "descriptionChars": 103,
+      "titleChars": 44,
+      "tags": [
+        "Swift",
+        "macOS",
+        "游戏开发",
+        "需求分析",
+        "项目管理"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC01-cover.png",
+      "images": [
+        "images/covers/FC01-cover.png",
+        "images/inline/FC01-figure-01.jpg",
+        "images/inline/FC01-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          2948,
+          2120
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC02",
+      "article": "FC02-SwiftUI与AppKit分工.md",
+      "config": "FC02-SwiftUI与AppKit分工.publish.json",
+      "title": "Swift macOS 开发实战 02｜SwiftUI 与 AppKit 混合开发，如何划分职责",
+      "descriptionChars": 111,
+      "titleChars": 48,
+      "tags": [
+        "Swift",
+        "macOS",
+        "SwiftUI",
+        "AppKit",
+        "软件架构"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC02-cover.png",
+      "images": [
+        "images/covers/FC02-cover.png",
+        "images/inline/FC02-figure-01.png",
+        "images/inline/FC02-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC03",
+      "article": "FC03-确定性发牌与版本.md",
+      "config": "FC03-确定性发牌与版本.publish.json",
+      "title": "Swift macOS 开发实战 03｜使用 Swift 实现可复现的洗牌算法",
+      "descriptionChars": 109,
+      "titleChars": 39,
+      "tags": [
+        "Swift",
+        "macOS",
+        "洗牌算法",
+        "随机数",
+        "Fisher-Yates"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC03-cover.png",
+      "images": [
+        "images/covers/FC03-cover.png",
+        "images/inline/FC03-figure-01.png",
+        "images/inline/FC03-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC04",
+      "article": "FC04-整组移动的递归证明.md",
+      "config": "FC04-整组移动的递归证明.publish.json",
+      "title": "Swift macOS 开发实战 04｜空当接龙整组移动的容量计算与递归实现",
+      "descriptionChars": 99,
+      "titleChars": 38,
+      "tags": [
+        "Swift",
+        "macOS",
+        "递归算法",
+        "空当接龙",
+        "规则设计"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC04-cover.png",
+      "images": [
+        "images/covers/FC04-cover.png",
+        "images/inline/FC04-figure-01.png",
+        "images/inline/FC04-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "FC05",
+      "article": "FC05-自动移牌收牌与提示.md",
+      "config": "FC05-自动移牌收牌与提示.publish.json",
+      "title": "Swift macOS 开发实战 05｜使用 Swift 实现自动移牌、安全收牌与提示",
+      "descriptionChars": 99,
+      "titleChars": 43,
+      "tags": [
+        "Swift",
+        "macOS",
+        "游戏算法",
+        "自动收牌",
+        "启发式算法"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC05-cover.png",
+      "images": [
+        "images/covers/FC05-cover.png",
+        "images/inline/FC05-figure-01.png",
+        "images/inline/FC05-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC06",
+      "article": "FC06-牌面素材与加工.md",
+      "config": "FC06-牌面素材与加工.publish.json",
+      "title": "Swift macOS 开发实战 06｜使用 SVG 与 Node.js 制作 macOS 游戏牌面",
+      "descriptionChars": 105,
+      "titleChars": 50,
+      "tags": [
+        "Swift",
+        "macOS",
+        "SVG",
+        "Node.js",
+        "游戏素材"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC06-cover.png",
+      "images": [
+        "images/covers/FC06-cover.png",
+        "images/inline/FC06-figure-01.png",
+        "images/inline/FC06-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1180,
+          700
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC07",
+      "article": "FC07-稳定牌桌布局.md",
+      "config": "FC07-稳定牌桌布局.publish.json",
+      "title": "Swift macOS 开发实战 07｜使用 Swift 计算稳定牌桌布局与命中区域",
+      "descriptionChars": 96,
+      "titleChars": 42,
+      "tags": [
+        "Swift",
+        "macOS",
+        "界面布局",
+        "命中检测",
+        "游戏开发"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC07-cover.png",
+      "images": [
+        "images/covers/FC07-cover.png",
+        "images/inline/FC07-figure-01.png",
+        "images/inline/FC07-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC08",
+      "article": "FC08-鼠标输入时序.md",
+      "config": "FC08-鼠标输入时序.publish.json",
+      "title": "Swift macOS 开发实战 08｜AppKit 鼠标事件处理，解决单击、双击与拖动冲突",
+      "descriptionChars": 96,
+      "titleChars": 46,
+      "tags": [
+        "Swift",
+        "macOS",
+        "AppKit",
+        "鼠标事件",
+        "状态管理"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC08-cover.png",
+      "images": [
+        "images/covers/FC08-cover.png",
+        "images/inline/FC08-figure-01.png",
+        "images/inline/FC08-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC09",
+      "article": "FC09-动画与胜利状态.md",
+      "config": "FC09-动画与胜利状态.publish.json",
+      "title": "Swift macOS 开发实战 09｜SwiftUI 与 AppKit 动画，如何分离显示与游戏状态",
+      "descriptionChars": 105,
+      "titleChars": 51,
+      "tags": [
+        "Swift",
+        "macOS",
+        "SwiftUI",
+        "AppKit",
+        "动画"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC09-cover.png",
+      "images": [
+        "images/covers/FC09-cover.png",
+        "images/inline/FC09-figure-01.png",
+        "images/inline/FC09-figure-02.jpg"
+      ],
+      "dimensions": [
+        [
+          1671,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          2948,
+          2120
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC10",
+      "article": "FC10-撤销重做与事务.md",
+      "config": "FC10-撤销重做与事务.publish.json",
+      "title": "Swift macOS 开发实战 10｜使用 Swift 实现撤销、重做与历史事务",
+      "descriptionChars": 98,
+      "titleChars": 41,
+      "tags": [
+        "Swift",
+        "macOS",
+        "撤销重做",
+        "状态管理",
+        "事务"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC10-cover.png",
+      "images": [
+        "images/covers/FC10-cover.png",
+        "images/inline/FC10-figure-01.png",
+        "images/inline/FC10-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC11",
+      "article": "FC11-自动存档与坏档保护.md",
+      "config": "FC11-自动存档与坏档保护.publish.json",
+      "title": "Swift macOS 开发实战 11｜使用 Swift Actor 实现自动存档与坏档保护",
+      "descriptionChars": 104,
+      "titleChars": 46,
+      "tags": [
+        "Swift",
+        "macOS",
+        "Swift并发",
+        "Actor",
+        "数据持久化"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC11-cover.png",
+      "images": [
+        "images/covers/FC11-cover.png",
+        "images/inline/FC11-figure-01.png",
+        "images/inline/FC11-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "FC12",
+      "article": "FC12-原生设置与声音.md",
+      "config": "FC12-原生设置与声音.publish.json",
+      "title": "Swift macOS 开发实战 12｜SwiftUI Settings 与 AVAudioPlayer，管理偏好和声音",
+      "descriptionChars": 118,
+      "titleChars": 60,
+      "tags": [
+        "Swift",
+        "macOS",
+        "SwiftUI",
+        "AVAudioPlayer",
+        "应用设置"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC12-cover.png",
+      "images": [
+        "images/covers/FC12-cover.png",
+        "images/inline/FC12-figure-01.jpg",
+        "images/inline/FC12-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1160,
+          1424
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC13",
+      "article": "FC13-九语言与RTL.md",
+      "config": "FC13-九语言与RTL.publish.json",
+      "title": "Swift macOS 开发实战 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局",
+      "descriptionChars": 106,
+      "titleChars": 53,
+      "tags": [
+        "Swift",
+        "macOS",
+        "国际化",
+        "RTL",
+        "SwiftUI"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC13-cover.png",
+      "images": [
+        "images/covers/FC13-cover.png",
+        "images/inline/FC13-figure-01.png",
+        "images/inline/FC13-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1671,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC14",
+      "article": "FC14-牌局身份与统计口径.md",
+      "config": "FC14-牌局身份与统计口径.publish.json",
+      "title": "Swift macOS 开发实战 14｜使用 Swift 建模牌局身份与游戏统计口径",
+      "descriptionChars": 104,
+      "titleChars": 42,
+      "tags": [
+        "Swift",
+        "macOS",
+        "数据建模",
+        "游戏统计",
+        "UUID"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC14-cover.png",
+      "images": [
+        "images/covers/FC14-cover.png",
+        "images/inline/FC14-figure-01.jpg",
+        "images/inline/FC14-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1800,
+          1464
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC15",
+      "article": "FC15-统计导入与恢复.md",
+      "config": "FC15-统计导入与恢复.publish.json",
+      "title": "Swift macOS 开发实战 15｜使用 Swift 处理 JSON 统计导入、冲突与恢复",
+      "descriptionChars": 101,
+      "titleChars": 47,
+      "tags": [
+        "Swift",
+        "macOS",
+        "JSON",
+        "数据导入",
+        "冲突处理"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC15-cover.png",
+      "images": [
+        "images/covers/FC15-cover.png",
+        "images/inline/FC15-figure-01.png",
+        "images/inline/FC15-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC16",
+      "article": "FC16-计时自然日与时区.md",
+      "config": "FC16-计时自然日与时区.publish.json",
+      "title": "Swift macOS 开发实战 16｜Swift 游戏计时，处理暂停、自然日与时区",
+      "descriptionChars": 93,
+      "titleChars": 42,
+      "tags": [
+        "Swift",
+        "macOS",
+        "计时器",
+        "时区",
+        "日期处理"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC16-cover.png",
+      "images": [
+        "images/covers/FC16-cover.png",
+        "images/inline/FC16-figure-01.jpg",
+        "images/inline/FC16-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          2948,
+          2120
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC17",
+      "article": "FC17-游戏验证策略.md",
+      "config": "FC17-游戏验证策略.publish.json",
+      "title": "Swift macOS 开发实战 17｜Swift 游戏测试，验证规则、交互与存档边界",
+      "descriptionChars": 99,
+      "titleChars": 43,
+      "tags": [
+        "Swift",
+        "macOS",
+        "软件测试",
+        "回归测试",
+        "游戏开发"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC17-cover.png",
+      "images": [
+        "images/covers/FC17-cover.png",
+        "images/inline/FC17-figure-01.png",
+        "images/inline/FC17-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 3,
+      "ready": true
+    },
+    {
+      "id": "FC18",
+      "article": "FC18-代码审查与复现.md",
+      "config": "FC18-代码审查与复现.publish.json",
+      "title": "Swift macOS 开发实战 18｜Swift 代码审查，如何复现问题与验证修复",
+      "descriptionChars": 99,
+      "titleChars": 42,
+      "tags": [
+        "Swift",
+        "macOS",
+        "代码审查",
+        "问题复现",
+        "回归测试"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC18-cover.png",
+      "images": [
+        "images/covers/FC18-cover.png",
+        "images/inline/FC18-figure-01.png",
+        "images/inline/FC18-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC19",
+      "article": "FC19-应用打包与发行.md",
+      "config": "FC19-应用打包与发行.publish.json",
+      "title": "Swift macOS 开发实战 19｜Swift 应用如何打包为 macOS App、DMG 和 ZIP",
+      "descriptionChars": 117,
+      "titleChars": 53,
+      "tags": [
+        "Swift",
+        "macOS",
+        "应用打包",
+        "DMG",
+        "软件发布"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC19-cover.png",
+      "images": [
+        "images/covers/FC19-cover.png",
+        "images/inline/FC19-figure-01.png",
+        "images/inline/FC19-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1671,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    },
+    {
+      "id": "FC20",
+      "article": "FC20-项目复盘.md",
+      "config": "FC20-项目复盘.publish.json",
+      "title": "Swift macOS 开发实战 20｜Swift macOS 项目复盘，从规则实现到桌面产品",
+      "descriptionChars": 101,
+      "titleChars": 47,
+      "tags": [
+        "Swift",
+        "macOS",
+        "项目复盘",
+        "软件工程",
+        "游戏开发"
+      ],
+      "categoryNames": [
+        "Swift",
+        "macOS 开发"
+      ],
+      "cover": "./images/covers/FC20-cover.png",
+      "images": [
+        "images/covers/FC20-cover.png",
+        "images/inline/FC20-figure-01.png",
+        "images/inline/FC20-figure-02.png"
+      ],
+      "dimensions": [
+        [
+          1672,
+          941
+        ],
+        [
+          1600,
+          900
+        ],
+        [
+          1600,
+          900
+        ]
+      ],
+      "codeBlocks": 2,
+      "ready": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "1": [
+    "README.md",
+    "docs/03-开发计划.md",
+    "docs/04-实现与验收记录.md",
+    "Sources/FreeCellCore/GameState.swift",
+    "Tests/FreeCellCoreTests/RulesTests.swift"
+  ],
+  "2": [
+    "Package.swift",
+    "Sources/FreeCellApp/GameSession.swift",
+    "Sources/FreeCellApp/GameBoard.swift"
+  ],
+  "3": [
+    "Sources/FreeCellCore/Card.swift",
+    "Sources/FreeCellCore/GameState.swift",
+    "Sources/FreeCellCore/GameArchive.swift"
+  ],
+  "4": [
+    "Sources/FreeCellCore/Rules.swift",
+    "Tests/FreeCellCoreTests/RulesTests.swift"
+  ],
+  "5": [
+    "Sources/FreeCellCore/Rules.swift",
+    "Sources/FreeCellApp/GameSession.swift"
+  ],
+  "6": [
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/style-cards.py",
+    "scripts/generate-cards.cjs",
+    "docs/card-resources.json"
+  ],
+  "7": [
+    "Sources/FreeCellPresentation/BoardLayout.swift",
+    "Sources/FreeCellApp/GameBoard.swift",
+    "Tests/FreeCellCoreTests/BoardLayoutChecks.swift"
+  ],
+  "8": [
+    "Sources/FreeCellApp/GameBoard.swift",
+    "Sources/FreeCellPresentation/ClickTiming.swift",
+    "docs/12-代码审查处理记录.md"
+  ],
+  "9": [
+    "Sources/FreeCellPresentation/BoardMotion.swift",
+    "Sources/FreeCellApp/GameView.swift",
+    "Sources/FreeCellApp/VictoryInputMonitor.swift",
+    "Sources/FreeCellApp/GameBoard.swift"
+  ],
+  "10": [
+    "Sources/FreeCellCore/GameArchive.swift",
+    "Sources/FreeCellApp/GameSession.swift"
+  ],
+  "11": [
+    "Sources/FreeCellApp/GameSession.swift",
+    "Tests/SessionChecks/SessionChecks.swift",
+    "docs/12-代码审查处理记录.md"
+  ],
+  "12": [
+    "Sources/FreeCellApp/AppSettings.swift",
+    "Sources/FreeCellApp/SettingsView.swift",
+    "Sources/FreeCellApp/GameAudio.swift"
+  ],
+  "13": [
+    "Sources/FreeCellApp/Localization.swift",
+    "Sources/FreeCellPresentation/GameLanguage.swift",
+    "Sources/FreeCellApp/GameLocaleModifier.swift"
+  ],
+  "14": [
+    "Sources/FreeCellApp/StatisticsModels.swift",
+    "Sources/FreeCellApp/StatisticsStore.swift",
+    "Sources/FreeCellApp/GameSession.swift"
+  ],
+  "15": [
+    "Sources/FreeCellApp/StatisticsStore.swift",
+    "Sources/FreeCellApp/StatisticsWindow.swift",
+    "Sources/FreeCellApp/GameSession.swift"
+  ],
+  "16": [
+    "Sources/FreeCellApp/GameSession.swift",
+    "Sources/FreeCellApp/StatisticsModels.swift",
+    "Sources/FreeCellApp/StatisticsStore.swift"
+  ],
+  "17": [
+    "Tests/FreeCellCoreTests/CheckRunner.swift",
+    "Tests/SessionChecks/SessionChecks.swift",
+    "scripts/check-localization.sh",
+    "scripts/check-session.sh",
+    "Tests/FreeCellCoreTests/BoardLayoutChecks.swift",
+    "README.md"
+  ],
+  "18": [
+    "docs/11-代码审查意见.md",
+    "docs/12-代码审查处理记录.md",
+    "Sources/FreeCellPresentation/ClickTiming.swift",
+    "Sources/FreeCellApp/GameBoard.swift"
+  ],
+  "19": [
+    "scripts/build-app.sh",
+    "scripts/package-release.sh",
+    "App/Info.plist",
+    "docs/09-GitHub发布准备.md"
+  ],
+  "20": [
+    "README.md",
+    "docs/07-固定牌宽与焦点调整.md",
+    "docs/14-游戏统计开发与验收记录.md",
+    "docs/15-胜利状态与庆祝界面.md",
+    "Sources/FreeCellCore/Rules.swift",
+    "Sources/FreeCellApp/GameSession.swift"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "purpose": "local-release-inventory",
+  "series": "Swift macOS 开发实战",
+  "platform": "csdn",
+  "pathBase": "manifest-directory",
+  "publishOrder": "FC01 → FC20",
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "items": [
+    {
+      "order": 1,
+      "id": "FC01",
+      "article": "../FC01-项目范围与验收.md",
+      "config": "../FC01-项目范围与验收.publish.json",
+      "images": [
+        "../images/covers/FC01-cover.png",
+        "../images/inline/FC01-figure-01.jpg",
+        "../images/inline/FC01-figure-02.png"
+      ]
+    },
+    {
+      "order": 2,
+      "id": "FC02",
+      "article": "../FC02-SwiftUI与AppKit分工.md",
+      "config": "../FC02-SwiftUI与AppKit分工.publish.json",
+      "images": [
+        "../images/covers/FC02-cover.png",
+        "../images/inline/FC02-figure-01.png",
+        "../images/inline/FC02-figure-02.png"
+      ]
+    },
+    {
+      "order": 3,
+      "id": "FC03",
+      "article": "../FC03-确定性发牌与版本.md",
+      "config": "../FC03-确定性发牌与版本.publish.json",
+      "images": [
+        "../images/covers/FC03-cover.png",
+        "../images/inline/FC03-figure-01.png",
+        "../images/inline/FC03-figure-02.png"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "FC04",
+      "article": "../FC04-整组移动的递归证明.md",
+      "config": "../FC04-整组移动的递归证明.publish.json",
+      "images": [
+        "../images/covers/FC04-cover.png",
+        "../images/inline/FC04-figure-01.png",
+        "../images/inline/FC04-figure-02.png"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "FC05",
+      "article": "../FC05-自动移牌收牌与提示.md",
+      "config": "../FC05-自动移牌收牌与提示.publish.json",
+      "images": [
+        "../images/covers/FC05-cover.png",
+        "../images/inline/FC05-figure-01.png",
+        "../images/inline/FC05-figure-02.png"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "FC06",
+      "article": "../FC06-牌面素材与加工.md",
+      "config": "../FC06-牌面素材与加工.publish.json",
+      "images": [
+        "../images/covers/FC06-cover.png",
+        "../images/inline/FC06-figure-01.png",
+        "../images/inline/FC06-figure-02.png"
+      ]
+    },
+    {
+      "order": 7,
+      "id": "FC07",
+      "article": "../FC07-稳定牌桌布局.md",
+      "config": "../FC07-稳定牌桌布局.publish.json",
+      "images": [
+        "../images/covers/FC07-cover.png",
+        "../images/inline/FC07-figure-01.png",
+        "../images/inline/FC07-figure-02.png"
+      ]
+    },
+    {
+      "order": 8,
+      "id": "FC08",
+      "article": "../FC08-鼠标输入时序.md",
+      "config": "../FC08-鼠标输入时序.publish.json",
+      "images": [
+        "../images/covers/FC08-cover.png",
+        "../images/inline/FC08-figure-01.png",
+        "../images/inline/FC08-figure-02.png"
+      ]
+    },
+    {
+      "order": 9,
+      "id": "FC09",
+      "article": "../FC09-动画与胜利状态.md",
+      "config": "../FC09-动画与胜利状态.publish.json",
+      "images": [
+        "../images/covers/FC09-cover.png",
+        "../images/inline/FC09-figure-01.png",
+        "../images/inline/FC09-figure-02.jpg"
+      ]
+    },
+    {
+      "order": 10,
+      "id": "FC10",
+      "article": "../FC10-撤销重做与事务.md",
+      "config": "../FC10-撤销重做与事务.publish.json",
+      "images": [
+        "../images/covers/FC10-cover.png",
+        "../images/inline/FC10-figure-01.png",
+        "../images/inline/FC10-figure-02.png"
+      ]
+    },
+    {
+      "order": 11,
+      "id": "FC11",
+      "article": "../FC11-自动存档与坏档保护.md",
+      "config": "../FC11-自动存档与坏档保护.publish.json",
+      "images": [
+        "../images/covers/FC11-cover.png",
+        "../images/inline/FC11-figure-01.png",
+        "../images/inline/FC11-figure-02.png"
+      ]
+    },
+    {
+      "order": 12,
+      "id": "FC12",
+      "article": "../FC12-原生设置与声音.md",
+      "config": "../FC12-原生设置与声音.publish.json",
+      "images": [
+        "../images/covers/FC12-cover.png",
+        "../images/inline/FC12-figure-01.jpg",
+        "../images/inline/FC12-figure-02.png"
+      ]
+    },
+    {
+      "order": 13,
+      "id": "FC13",
+      "article": "../FC13-九语言与RTL.md",
+      "config": "../FC13-九语言与RTL.publish.json",
+      "images": [
+        "../images/covers/FC13-cover.png",
+        "../images/inline/FC13-figure-01.png",
+        "../images/inline/FC13-figure-02.png"
+      ]
+    },
+    {
+      "order": 14,
+      "id": "FC14",
+      "article": "../FC14-牌局身份与统计口径.md",
+      "config": "../FC14-牌局身份与统计口径.publish.json",
+      "images": [
+        "../images/covers/FC14-cover.png",
+        "../images/inline/FC14-figure-01.jpg",
+        "../images/inline/FC14-figure-02.png"
+      ]
+    },
+    {
+      "order": 15,
+      "id": "FC15",
+      "article": "../FC15-统计导入与恢复.md",
+      "config": "../FC15-统计导入与恢复.publish.json",
+      "images": [
+        "../images/covers/FC15-cover.png",
+        "../images/inline/FC15-figure-01.png",
+        "../images/inline/FC15-figure-02.png"
+      ]
+    },
+    {
+      "order": 16,
+      "id": "FC16",
+      "article": "../FC16-计时自然日与时区.md",
+      "config": "../FC16-计时自然日与时区.publish.json",
+      "images": [
+        "../images/covers/FC16-cover.png",
+        "../images/inline/FC16-figure-01.jpg",
+        "../images/inline/FC16-figure-02.png"
+      ]
+    },
+    {
+      "order": 17,
+      "id": "FC17",
+      "article": "../FC17-游戏验证策略.md",
+      "config": "../FC17-游戏验证策略.publish.json",
+      "images": [
+        "../images/covers/FC17-cover.png",
+        "../images/inline/FC17-figure-01.png",
+        "../images/inline/FC17-figure-02.png"
+      ]
+    },
+    {
+      "order": 18,
+      "id": "FC18",
+      "article": "../FC18-代码审查与复现.md",
+      "config": "../FC18-代码审查与复现.publish.json",
+      "images": [
+        "../images/covers/FC18-cover.png",
+        "../images/inline/FC18-figure-01.png",
+        "../images/inline/FC18-figure-02.png"
+      ]
+    },
+    {
+      "order": 19,
+      "id": "FC19",
+      "article": "../FC19-应用打包与发行.md",
+      "config": "../FC19-应用打包与发行.publish.json",
+      "images": [
+        "../images/covers/FC19-cover.png",
+        "../images/inline/FC19-figure-01.png",
+        "../images/inline/FC19-figure-02.png"
+      ]
+    },
+    {
+      "order": 20,
+      "id": "FC20",
+      "article": "../FC20-项目复盘.md",
+      "config": "../FC20-项目复盘.publish.json",
+      "images": [
+        "../images/covers/FC20-cover.png",
+        "../images/inline/FC20-figure-01.png",
+        "../images/inline/FC20-figure-02.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "FC01",
+  "platform": "csdn",
+  "title": "Swift macOS 开发实战 01｜用 Swift 开发空当接龙，如何定义范围与验收",
+  "description": "以 Swift 空当接龙项目为例，梳理原生 macOS 应用从规则实现到可交付产品的需求边界。结合首版范围、风险排序和可观察的验收行为，说明如何安排输入、动画、存档与发行，避免把“能玩”误当成项目已经完成。",
+  "tags": [
+    "Swift",
+    "macOS",
+    "游戏开发",
+    "需求分析",
+    "项目管理"
+  ],
+  "categoryNames": [
+    "Swift",
+    "macOS 开发"
+  ],
+  "articleType": "original",
+  "cover": "./images/covers/FC01-cover.png",
+  "ready": true
+}

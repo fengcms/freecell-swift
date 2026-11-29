@@ -1,0 +1,342 @@
+{
+  "source_index": "/Users/fungleo/Documents/Blogs/csdn-archive/README.md",
+  "selection": "已发布文章采用归档中的原文 URL；本系列只回顾更早篇目，未获发布 URL 的不造链接。",
+  "articles": [
+    {
+      "article": "FC01-项目范围与验收.md",
+      "published_reading": [
+        {
+          "id": "170931796",
+          "title": "FengCMS ·PHP+MySQL 升级实录 · 安全加固的克制：一份“不做什么“清单，比修了几个漏洞更重要",
+          "url": "https://blog.csdn.net/fungleo/article/details/170931796",
+          "reason": "关于范围控制、暂缓事项和验收边界，可以对照这份“不做什么”清单。"
+        }
+      ],
+      "earlier_series_articles": []
+    },
+    {
+      "article": "FC02-SwiftUI与AppKit分工.md",
+      "published_reading": [
+        {
+          "id": "167266219",
+          "title": "成为全栈·Flutter App 篇·从 React 到 Flutter：声明式 UI 相似，状态与布局模型哪里不同",
+          "url": "https://blog.csdn.net/fungleo/article/details/167266219",
+          "reason": "对照声明式 UI 的状态与布局模型，理解换框架时哪些经验能复用。"
+        },
+        {
+          "id": "167476932",
+          "title": "成为全栈·Flutter App 篇·Riverpod 状态边界：会话、服务端数据和表单草稿",
+          "url": "https://blog.csdn.net/fungleo/article/details/167476932",
+          "reason": "从另一套客户端实现看会话、数据与局部状态的职责划分。"
+        }
+      ],
+      "earlier_series_articles": [
+        1
+      ]
+    },
+    {
+      "article": "FC03-确定性发牌与版本.md",
+      "published_reading": [
+        {
+          "id": "170822232",
+          "title": "成为全栈·Vue 管理后台篇·Vue 后台测试怎么分层：从纯函数到真实页面路径",
+          "url": "https://blog.csdn.net/fungleo/article/details/170822232",
+          "reason": "固定输入与纯函数检查属于哪一层证据，可以结合这篇测试分层文章阅读。"
+        }
+      ],
+      "earlier_series_articles": [
+        2
+      ]
+    },
+    {
+      "article": "FC04-整组移动的递归证明.md",
+      "published_reading": [
+        {
+          "id": "104414964",
+          "title": "JS数组递归——构建 element 级联选择器树形数据",
+          "url": "https://blog.csdn.net/fungleo/article/details/104414964",
+          "reason": "用树形数据转换再练习递归拆分与终止条件；业务不同，但递归思考方式可以对照。"
+        }
+      ],
+      "earlier_series_articles": [
+        3
+      ]
+    },
+    {
+      "article": "FC05-自动移牌收牌与提示.md",
+      "published_reading": [
+        {
+          "id": "165445806",
+          "title": "成为全栈·Node 后端篇·数据建模手艺：状态机、冗余计数与适配层的心法清单",
+          "url": "https://blog.csdn.net/fungleo/article/details/165445806",
+          "reason": "延伸理解规则、状态转换和适配层的分工，不把所有判断塞进界面。"
+        }
+      ],
+      "earlier_series_articles": [
+        4
+      ]
+    },
+    {
+      "article": "FC06-牌面素材与加工.md",
+      "published_reading": [
+        {
+          "id": "78895735",
+          "title": "Python3 初学实践案例（12）将源目录中的图片根据设定最长边参数保存到目标目录脚本（Image 的使用）",
+          "url": "https://blog.csdn.net/fungleo/article/details/78895735",
+          "reason": "同样是批量图片加工，重点对照尺寸约束、输出目录与源文件保留。"
+        }
+      ],
+      "earlier_series_articles": [
+        2
+      ]
+    },
+    {
+      "article": "FC07-稳定牌桌布局.md",
+      "published_reading": [
+        {
+          "id": "167266219",
+          "title": "成为全栈·Flutter App 篇·从 React 到 Flutter：声明式 UI 相似，状态与布局模型哪里不同",
+          "url": "https://blog.csdn.net/fungleo/article/details/167266219",
+          "reason": "从 Flutter 的父级约束再看宽高计算，避免把一种布局直觉直接套进另一种框架。"
+        },
+        {
+          "id": "168242252",
+          "title": "成为全栈·Flutter App 篇·主题与可访问性：深浅色、大字号和触控体验",
+          "url": "https://blog.csdn.net/fungleo/article/details/168242252",
+          "reason": "补充大字号、触控和可访问性检查，区分“放得下”和“用得顺”。"
+        }
+      ],
+      "earlier_series_articles": [
+        6
+      ]
+    },
+    {
+      "article": "FC08-鼠标输入时序.md",
+      "published_reading": [
+        {
+          "id": "168963527",
+          "title": "成为全栈·Taro 小程序篇·图片上传：选择、取消、会话切换与提交协调",
+          "url": "https://blog.csdn.net/fungleo/article/details/168963527",
+          "reason": "选择、取消和会话代次检查，与牌桌拒绝过期手势有相通的思路。"
+        }
+      ],
+      "earlier_series_articles": [
+        7
+      ]
+    },
+    {
+      "article": "FC09-动画与胜利状态.md",
+      "published_reading": [
+        {
+          "id": "170566676",
+          "title": "成为全栈·Vue 管理后台篇·Pinia 与 Zustand：客户端状态应该保存什么",
+          "url": "https://blog.csdn.net/fungleo/article/details/170566676",
+          "reason": "对照持久化偏好与临时交互状态的边界，理解动画为何不应成为业务事实。"
+        }
+      ],
+      "earlier_series_articles": [
+        8
+      ]
+    },
+    {
+      "article": "FC10-撤销重做与事务.md",
+      "published_reading": [
+        {
+          "id": "169545792",
+          "title": "成为全栈·Go 后端篇·文章状态机与审核通知：事务该由谁持有",
+          "url": "https://blog.csdn.net/fungleo/article/details/169545792",
+          "reason": "对照另一种业务中“事务跟着一次动作走”的设计；数据库事务与本篇历史事务并非同一机制。"
+        }
+      ],
+      "earlier_series_articles": [
+        9
+      ]
+    },
+    {
+      "article": "FC11-自动存档与坏档保护.md",
+      "published_reading": [
+        {
+          "id": "171114075",
+          "title": "FengCMS · PHP+MySQL升级实录 ·并发一致性连环坑：模板缓存、排队保存、备份恢复的竞态",
+          "url": "https://blog.csdn.net/fungleo/article/details/171114075",
+          "reason": "延伸看排队保存、版本复核和备份恢复中的竞态。"
+        },
+        {
+          "id": "169830493",
+          "title": "成为全栈·Go 后端篇·Go 后端怎么测试：从成功响应到故障后置状态",
+          "url": "https://blog.csdn.net/fungleo/article/details/169830493",
+          "reason": "从失败后数据是否保持正确的角度，理解坏档保护该怎样验证。"
+        }
+      ],
+      "earlier_series_articles": [
+        10
+      ]
+    },
+    {
+      "article": "FC12-原生设置与声音.md",
+      "published_reading": [
+        {
+          "id": "170566676",
+          "title": "成为全栈·Vue 管理后台篇·Pinia 与 Zustand：客户端状态应该保存什么",
+          "url": "https://blog.csdn.net/fungleo/article/details/170566676",
+          "reason": "关注 UI 偏好的持久化范围，以及跨版本兼容为什么也是契约。"
+        }
+      ],
+      "earlier_series_articles": [
+        2
+      ]
+    },
+    {
+      "article": "FC13-九语言与RTL.md",
+      "published_reading": [
+        {
+          "id": "168242252",
+          "title": "成为全栈·Flutter App 篇·主题与可访问性：深浅色、大字号和触控体验",
+          "url": "https://blog.csdn.net/fungleo/article/details/168242252",
+          "reason": "重点对照长文本、大字号与可访问性验收；它不是本地化教程，但能补充语言切换后的界面检查。"
+        }
+      ],
+      "earlier_series_articles": [
+        12
+      ]
+    },
+    {
+      "article": "FC14-牌局身份与统计口径.md",
+      "published_reading": [
+        {
+          "id": "169736465",
+          "title": "成为全栈·Go 后端篇·点赞收藏与会员记录：关系表如何守住计数不变量",
+          "url": "https://blog.csdn.net/fungleo/article/details/169736465",
+          "reason": "对照关系事实、展示计数和重复操作，理解统计为什么需要身份与明确口径。"
+        },
+        {
+          "id": "165445806",
+          "title": "成为全栈·Node 后端篇·数据建模手艺：状态机、冗余计数与适配层的心法清单",
+          "url": "https://blog.csdn.net/fungleo/article/details/165445806",
+          "reason": "继续阅读状态机与冗余计数的建模取舍。"
+        }
+      ],
+      "earlier_series_articles": [
+        10
+      ]
+    },
+    {
+      "article": "FC15-统计导入与恢复.md",
+      "published_reading": [
+        {
+          "id": "169828318",
+          "title": "成为全栈·Go 后端篇·文件与数据库没有共同事务：共享附件怎样补偿",
+          "url": "https://blog.csdn.net/fungleo/article/details/169828318",
+          "reason": "对照跨资源部分成功与补偿，理解两个文件各自保存为何不等于共同事务。"
+        },
+        {
+          "id": "171114057",
+          "title": "FengCMS · PHP+MySQL 升级实录·模型导入从“加密 SQL 码“到.fengmodel.json",
+          "url": "https://blog.csdn.net/fungleo/article/details/171114057",
+          "reason": "延伸理解 JSON 只是描述格式，导入仍需校验结构、边界与业务规则。"
+        }
+      ],
+      "earlier_series_articles": [
+        11,
+        14
+      ]
+    },
+    {
+      "article": "FC16-计时自然日与时区.md",
+      "published_reading": [
+        {
+          "id": "169639499",
+          "title": "成为全栈·Go 后端篇·阅读量与内容辅助：滚动冷却为什么不能按天分桶",
+          "url": "https://blog.csdn.net/fungleo/article/details/169639499",
+          "reason": "用午夜附近的例子区分自然日与滚动时长，避免把不同时间口径混用。"
+        },
+        {
+          "id": "168641359",
+          "title": "成为全栈·Taro 小程序篇·四 Tab 与页面栈：小程序生命周期如何影响页面状态",
+          "url": "https://blog.csdn.net/fungleo/article/details/168641359",
+          "reason": "对照页面隐藏时停止计时，以及生命周期事件与数据事件的区别。"
+        }
+      ],
+      "earlier_series_articles": [
+        14
+      ]
+    },
+    {
+      "article": "FC17-游戏验证策略.md",
+      "published_reading": [
+        {
+          "id": "170822232",
+          "title": "成为全栈·Vue 管理后台篇·Vue 后台测试怎么分层：从纯函数到真实页面路径",
+          "url": "https://blog.csdn.net/fungleo/article/details/170822232",
+          "reason": "继续比较纯函数、集成和真实页面路径分别能够证明什么。"
+        },
+        {
+          "id": "169830493",
+          "title": "成为全栈·Go 后端篇·Go 后端怎么测试：从成功响应到故障后置状态",
+          "url": "https://blog.csdn.net/fungleo/article/details/169830493",
+          "reason": "把断言落到故障后的状态，而不只检查成功返回。"
+        }
+      ],
+      "earlier_series_articles": [
+        4,
+        11
+      ]
+    },
+    {
+      "article": "FC18-代码审查与复现.md",
+      "published_reading": [
+        {
+          "id": "170872417",
+          "title": "FengCMS · PHP+MySQL 升级实录 · 代码审计报告怎么写才有用：P1/P2 分级、证据链与推进顺序",
+          "url": "https://blog.csdn.net/fungleo/article/details/170872417",
+          "reason": "围绕确认缺陷、条件风险与证据链，理解审查意见如何核对。"
+        },
+        {
+          "id": "170872426",
+          "title": "FengCMS · PHP+MySQL 升级实录· 代码审计怎么闭环：REVIEW到 CLOSURE 四件套，12 个域90 篇修复文档跟到底",
+          "url": "https://blog.csdn.net/fungleo/article/details/170872426",
+          "reason": "从发现、修复到复验关闭，补充审查结论的追踪方法。"
+        }
+      ],
+      "earlier_series_articles": [
+        17
+      ]
+    },
+    {
+      "article": "FC19-应用打包与发行.md",
+      "published_reading": [
+        {
+          "id": "171501541",
+          "title": "FengCMS · PHP+MySQL 升级实录 · 开源发布工程：GitHub Releases + SHA-256+ 三版发布说明",
+          "url": "https://blog.csdn.net/fungleo/article/details/171501541",
+          "reason": "对照标签、发布包内容与 SHA-256 的对应关系。"
+        },
+        {
+          "id": "168242443",
+          "title": "成为全栈·Flutter App 篇·Flutter 构建与发布准备：Android、iOS 和签名边界",
+          "url": "https://blog.csdn.net/fungleo/article/details/168242443",
+          "reason": "从移动端发行再看构建、签名配置和实机验证的边界。"
+        }
+      ],
+      "earlier_series_articles": [
+        6,
+        17
+      ]
+    },
+    {
+      "article": "FC20-项目复盘.md",
+      "published_reading": [
+        {
+          "id": "170872399",
+          "title": "FengCMS · PHP+MySQL 升级实录 · 一个不懂PHP 的后端，三天 216次提交完成十三年老站安全升级（项目复盘）",
+          "url": "https://blog.csdn.net/fungleo/article/details/170872399",
+          "reason": "对照另一个真实项目的范围、验证与未完成事项，回看个人项目的交付方法。"
+        }
+      ],
+      "earlier_series_articles": [
+        18,
+        19
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "mode": "built-in image_gen",
+  "reference": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-89a625f1-e05e-4abc-9774-3538df1e9eee.png",
+  "basePrompt": "Edit this approved blog cover template. Preserve EXACT same dark navy technical blueprint style, Swift orange bird, green FreeCell macOS window illustration at right, cyan fine grid, orange accents, layout, author FungLeo, series heading Swift macOS 开发实战, technology line SwiftUI · AppKit · FreeCell. This is one of a uniform twenty-cover series. Only replace the orange episode badge and large Chinese topic title. Keep text fully within left text area, use two lines for long topics, avoid collisions with window. Keep landscape 16:9 format. No extra text. ",
+  "topics": [
+    "项目范围与验收",
+    "SwiftUI 与 AppKit",
+    "可复现的洗牌算法",
+    "整组移动与递归",
+    "自动移牌与提示",
+    "牌面素材与加工",
+    "稳定牌桌布局",
+    "鼠标事件与拖动",
+    "动画与胜利状态",
+    "撤销重做与事务",
+    "自动存档与保护",
+    "原生设置与声音",
+    "多语言与 RTL",
+    "牌局身份与统计",
+    "统计导入与恢复",
+    "计时与自然日",
+    "游戏验证策略",
+    "代码审查与复现",
+    "应用打包与发行",
+    "从规则到桌面产品"
+  ],
+  "files": [
+    {
+      "n": 1,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-89a625f1-e05e-4abc-9774-3538df1e9eee.png"
+    },
+    {
+      "n": 2,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-fddbf82d-df6a-4b70-a87f-b49ff7158c27.png"
+    },
+    {
+      "n": 3,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-74452a72-163d-43a0-aedb-41b051e2b58f.png"
+    },
+    {
+      "n": 4,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-d3515c66-a7c5-4e3f-811e-a00ecbbbc9ba.png"
+    },
+    {
+      "n": 5,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-0c6b4c79-005e-4602-a83b-8d7e6749de0c.png"
+    },
+    {
+      "n": 6,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-13d2a351-3dd3-4324-ba20-f9a9ebf15548.png"
+    },
+    {
+      "n": 7,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-31c832b8-1669-4bf1-88e8-f6fb78905cac.png"
+    },
+    {
+      "n": 8,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-e3ec26e7-c197-4f11-9680-42181efc7a17.png"
+    },
+    {
+      "n": 9,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-f9338e3e-17e7-4252-9391-ec7ad58e185b.png"
+    },
+    {
+      "n": 10,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-7552c071-a6e3-4266-80d8-ea9e211967da.png"
+    },
+    {
+      "n": 11,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-c3f4b838-3dcc-4c96-b090-78b2e3caf687.png"
+    },
+    {
+      "n": 12,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-6583fece-2bcd-4558-8d1d-575e0f525cf3.png"
+    },
+    {
+      "n": 13,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-1df6543c-a180-43da-9d70-034ce962d3be.png"
+    },
+    {
+      "n": 14,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-c50844d2-f612-4014-89c8-d0aaa92be5c1.png"
+    },
+    {
+      "n": 15,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-0eb74395-0e84-42ca-bb3d-2c8cb06336e0.png"
+    },
+    {
+      "n": 16,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-1e755382-0d53-41a0-9309-f654912cb625.png"
+    },
+    {
+      "n": 17,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-e9eff0cd-f14f-4f39-81fc-7ef980470ab9.png"
+    },
+    {
+      "n": 18,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-be290507-4e6d-4684-91f9-717f040ee558.png"
+    },
+    {
+      "n": 19,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-d0596e5b-8dc4-4967-aaf8-472a512c34e5.png"
+    },
+    {
+      "n": 20,
+      "path": "/Users/fungleo/.codex/generated_images/01a1bfe2-263a-7d41-a63e-54a016601ea2/exec-2495d80b-62bf-47a8-b6dc-ac6b53044569.png"
+    }
+  ]
+}
