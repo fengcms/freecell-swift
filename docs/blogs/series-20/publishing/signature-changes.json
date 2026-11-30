@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-30",
+  "from": "本文由 FungLeo 主导，Deepseek 优化校阅，转发请注明首发地址，谢谢大家！",
+  "to": "本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！",
+  "changes": [
+    {
+      "article": "FC03-确定性发牌与版本.md",
+      "beforeSha256": "d511a2b25ad08989e2b371bf6b2e9cf5aa1bbf87a80e3fd92f5649c3f749e32e",
+      "afterSha256": "36f5610170ac5db0565ca062f61c6c73e7e1233c343b55baadaffaae9168bcfd"
+    },
+    {
+      "article": "FC04-整组移动的递归证明.md",
+      "beforeSha256": "f5ef06af2df15bc677f6c175d39f18e733af682c4d20b98c49ca403dcb2bb755",
+      "afterSha256": "7ab7ea1a4f790aee421cf42bd6b844077353038dcb1bf3bdbac83bd1e69fd45b"
+    },
+    {
+      "article": "FC05-自动移牌收牌与提示.md",
+      "beforeSha256": "c7b078ceff0eff7fdd996dd93228ea0d18b173123ebf189ddd5031553b56c782",
+      "afterSha256": "b641b9a12f9f02a371d0a63843233198df76a46d8756670ec4b3b4c1e7222c8e"
+    },
+    {
+      "article": "FC06-牌面素材与加工.md",
+      "beforeSha256": "69ba04f4c9841dbdda2807c63380a881a4577a347ae6a643eeafe3f846fff826",
+      "afterSha256": "7d06758e5e3789a738e9a37763c4ef3aa410a1a431765623c9e793e107ee59d2"
+    },
+    {
+      "article": "FC07-稳定牌桌布局.md",
+      "beforeSha256": "d721cf8a76f67600b179dcbf62f5f86d6750e8897945d63a35f818ec81c8c5be",
+      "afterSha256": "66ea9dea4ac13849de753fb7dfd2062c6e0803a5b8cf1e2a9296e08c0addba7a"
+    },
+    {
+      "article": "FC08-鼠标输入时序.md",
+      "beforeSha256": "3e207dd51d7bf93bd3c010cc87ecaa20e530624579606c8c41945e8aafb65dfc",
+      "afterSha256": "c54caadd9417acc11a398fe3283d9c3ae9a280c91e3841c652bcab39a56cf381"
+    },
+    {
+      "article": "FC09-动画与胜利状态.md",
+      "beforeSha256": "5ed90ff57f88e4b145aad1e85f55e7d414f31e428a4c83c4b9687d2a62633009",
+      "afterSha256": "adebc50756d6e90e34a5c166908096cce5380e4986bb5c2d2d7a7aa9b98c9017"
+    },
+    {
+      "article": "FC10-撤销重做与事务.md",
+      "beforeSha256": "f458278e8a2c2608755e3d47900d4ebdc50620285085d949a5c631b1b7ec0c89",
+      "afterSha256": "9bd6fa485fd4bd203bd51ba6de8b5725cc75363f4027e9fdd71ca3d2f29dad6f"
+    },
+    {
+      "article": "FC11-自动存档与坏档保护.md",
+      "beforeSha256": "79440345da4416ce9d8d3e38a67433d699805d6c6101207c0a46ada7a117a4c7",
+      "afterSha256": "a49f63b650885d9767f9a8e7d31b5338359b9ae6fe704492256452b478699bdc"
+    },
+    {
+      "article": "FC12-原生设置与声音.md",
+      "beforeSha256": "ab729a613af17e809a8805b86953c66163c0d68e41795d400a1c3318cb2e7935",
+      "afterSha256": "1d25c4019564162247ecd342eb33a5437159100a5974c0468ed96f0a6d2894f0"
+    },
+    {
+      "article": "FC13-九语言与RTL.md",
+      "beforeSha256": "e2eb5c249f483858de1349b996c621d2ebbbd72aeb45082856088b778c1601d6",
+      "afterSha256": "29db80d3ec4dd866d532d91b19ce4be7692ff5ecc748d1cc097a9efd460f90f5"
+    },
+    {
+      "article": "FC14-牌局身份与统计口径.md",
+      "beforeSha256": "f5b902b27017930c4cffa810ce4d777dd9016f295bfd00be27e2aca66d162cd4",
+      "afterSha256": "637be2c1fcf9c1803937a5d7b0579349f6604582f364621e2fc8dce8879da4b1"
+    },
+    {
+      "article": "FC15-统计导入与恢复.md",
+      "beforeSha256": "2f29527d733c96e8a1cb1bf08c2b53285e368e182f3660303dced9f49cb73322",
+      "afterSha256": "baddea91f08d80016f46ddf5d28aaa0026d86573b120fd163d618b7a97ce3a1e"
+    },
+    {
+      "article": "FC16-计时自然日与时区.md",
+      "beforeSha256": "33622b755560ef574a7633244fd7eec06870c4d28d71f67c49c705755402a6b6",
+      "afterSha256": "21c2a91a4b792df19cf397caf4a7659b6b73905bedf456b3f887ea44344d36c3"
+    },
+    {
+      "article": "FC17-游戏验证策略.md",
+      "beforeSha256": "50237cd9e77647b57995480b709b7ce191e90fdc2ca15de24b1afa553370790b",
+      "afterSha256": "cd72b874955ef007143e8282dca5027877720b22308ea32a0cd29d4053217cfe"
+    },
+    {
+      "article": "FC18-代码审查与复现.md",
+      "beforeSha256": "3ecc55b8332cb6555c0889c73f29c01623be5789b0beddf34e94417cec32f5c3",
+      "afterSha256": "ae3da92e88a15a01daaf7487663c52641804da653d853914f085f1aafd3df070"
+    },
+    {
+      "article": "FC19-应用打包与发行.md",
+      "beforeSha256": "aa163a0c702514da3ed9114e20ae7a5504e59d97ac6ac97cf271d548f52a133b",
+      "afterSha256": "9c94eaea3aa9ee8d77c866eab88a5beae21d78f7ca0795649b9f0f7b10796fe7"
+    },
+    {
+      "article": "FC20-项目复盘.md",
+      "beforeSha256": "bace03fb47eb30d6de94b1484593022f9fdf8caa2e24f0a37a6e68c9e116a909",
+      "afterSha256": "cb3c612c2e9d150ca865b34128ffd2a37818d6f67a518bc8fc69c37201379e5d"
+    }
+  ]
+}

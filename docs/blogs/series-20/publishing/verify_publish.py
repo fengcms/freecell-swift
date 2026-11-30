@@ -32,8 +32,17 @@ def verify():
     published={x['id']:x['url'] for x in ledger['items'] if x['status']=='published' and x.get('url')}
     title_changes=json.loads((ROOT/'publishing/title-changes.json').read_text())['changes']
     assert len(title_changes)==20
+    signature_log=json.loads((ROOT/'publishing/signature-changes.json').read_text())
+    signature_changes={x['article']:x for x in signature_log['changes']}
     for name,sha in baseline.items():
         data=(ROOT/corrections.get(name,name)).read_bytes()
+        if name in signature_changes:
+            change=signature_changes[name]
+            assert hashlib.sha256(data).hexdigest()==change['afterSha256']
+            text=data.decode()
+            assert text.count(signature_log['to'])==1
+            data=text.replace(signature_log['to'],signature_log['from'],1).encode()
+            assert hashlib.sha256(data).hexdigest()==change['beforeSha256']
         if name in current:
             title_change=next(x for x in title_changes if x['article']==name)
             assert hashlib.sha256(data).hexdigest()==title_change['afterSha256'],f'Unrecorded title changes: {name}'
