@@ -35,7 +35,7 @@
       "language": "swift",
       "source": "Sources/FreeCellCore/GameState.swift",
       "line": 32,
-      "lines": 6
+      "lines": 2
     },
     {
       "article": "FC03-确定性发牌与版本.md",
@@ -49,7 +49,7 @@
       "language": "swift",
       "source": "Sources/FreeCellCore/Rules.swift",
       "line": 8,
-      "lines": 4
+      "lines": 3
     },
     {
       "article": "FC04-整组移动的递归证明.md",
@@ -105,14 +105,14 @@
       "language": "swift",
       "source": "Sources/FreeCellPresentation/BoardLayout.swift",
       "line": 40,
-      "lines": 3
+      "lines": 2
     },
     {
       "article": "FC08-鼠标输入时序.md",
       "language": "swift",
       "source": "Sources/FreeCellPresentation/ClickTiming.swift",
       "line": 5,
-      "lines": 8
+      "lines": 4
     },
     {
       "article": "FC08-鼠标输入时序.md",
@@ -154,7 +154,7 @@
       "language": "swift",
       "source": "Sources/FreeCellApp/GameSession.swift",
       "line": 8,
-      "lines": 10
+      "lines": 9
     },
     {
       "article": "FC11-自动存档与坏档保护.md",

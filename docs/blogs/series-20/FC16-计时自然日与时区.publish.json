@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC16",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 16｜Swift 游戏计时，处理暂停、自然日与时区",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 16｜Swift 游戏计时，处理暂停、自然日与时区",
   "description": "分析 Swift 游戏中的有效用时、累计时长、自然日和时区归属。将单调时钟与日历时间分开，讨论暂停、失活、撤销和重开的不同含义，并通过跨午夜样例说明当前采样归属与精确按日切分之间的差别。",
   "tags": [
     "Swift",

@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC17",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 17｜Swift 游戏测试，验证规则、交互与存档边界",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 17｜Swift 游戏测试，验证规则、交互与存档边界",
   "description": "围绕 Swift 空当接龙建立分层验证思路：用固定输入与反例检查规则，用往返与故障注入检查历史和存档，再以真实应用验证交互与发行。结合现有检查入口，说明测试结果的覆盖范围，以及旧测试为何也需要维护。",
   "tags": [
     "Swift",

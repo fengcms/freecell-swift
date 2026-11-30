@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC18",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 18｜Swift 代码审查，如何复现问题与验证修复",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 18｜Swift 代码审查，如何复现问题与验证修复",
   "description": "通过 Swift 项目的代码审查与处理记录，区分已复现缺陷、未复现风险和维护性改进。围绕双击长按、坏档保护与命中逻辑，展示如何核对触发条件、限定修复范围并验证失败后的状态，让审查结论有可追溯的证据。",
   "tags": [
     "Swift",

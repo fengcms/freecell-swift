@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC09",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 09｜SwiftUI 与 AppKit 动画，如何分离显示与游戏状态",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 09｜SwiftUI 与 AppKit 动画，如何分离显示与游戏状态",
   "description": "介绍 SwiftUI 与 AppKit 游戏中业务终态和动画过程的分离方式。沿规则提交、状态差异与飞牌时间线分析显示逻辑，再讨论动画中断、减少动态效果、胜利输入和结算去重，保证视觉反馈不改变已经提交的游戏结果。",
   "tags": [
     "Swift",

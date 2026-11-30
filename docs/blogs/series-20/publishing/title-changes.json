@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-30",
+  "scope": "local-only",
+  "changes": [
+    {
+      "article": "FC01-项目范围与验收.md",
+      "beforeSha256": "26b83035cf6db4896212af1a3e32768bb03cb68ea4889ef0b64dc2c138d2c3ea",
+      "afterSha256": "ed4920b9811ef566da2b24f92c459a79011f9a32577a18d0c72d4dcb5b39041b",
+      "from": "Swift macOS 开发实战 01｜用 Swift 开发空当接龙，如何定义范围与验收",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 01｜用 Swift 开发空当接龙，如何定义范围与验收"
+    },
+    {
+      "article": "FC02-SwiftUI与AppKit分工.md",
+      "beforeSha256": "49644145a60042d09e9142d4ec7e15fc1f3b71605264d9d595cce1b80b6b5e73",
+      "afterSha256": "338a5ba6843cff26a39684e5d60e4efe0228fb1049d4efa99f59d1335285922e",
+      "from": "Swift macOS 开发实战 02｜SwiftUI 与 AppKit 混合开发，如何划分职责",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 02｜SwiftUI 与 AppKit 混合开发，如何划分职责"
+    },
+    {
+      "article": "FC03-确定性发牌与版本.md",
+      "beforeSha256": "9c2425567b17005799ddf3deeb294ee620866cdf73b629f1dfb3e3a1786f15b4",
+      "afterSha256": "d511a2b25ad08989e2b371bf6b2e9cf5aa1bbf87a80e3fd92f5649c3f749e32e",
+      "from": "Swift macOS 开发实战 03｜使用 Swift 实现可复现的洗牌算法",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 03｜使用 Swift 实现可复现的洗牌算法"
+    },
+    {
+      "article": "FC04-整组移动的递归证明.md",
+      "beforeSha256": "a44e1d0f027d0cb55e0a0e4700dfa06a6585a5d7236a29d3f6e0175669820ce6",
+      "afterSha256": "f5ef06af2df15bc677f6c175d39f18e733af682c4d20b98c49ca403dcb2bb755",
+      "from": "Swift macOS 开发实战 04｜空当接龙整组移动的容量计算与递归实现",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 04｜空当接龙整组移动的容量计算与递归实现"
+    },
+    {
+      "article": "FC05-自动移牌收牌与提示.md",
+      "beforeSha256": "44bf1f625254a843405decb0484988623d54aa4b63e4118e9d1b0b5947080148",
+      "afterSha256": "c7b078ceff0eff7fdd996dd93228ea0d18b173123ebf189ddd5031553b56c782",
+      "from": "Swift macOS 开发实战 05｜使用 Swift 实现自动移牌、安全收牌与提示",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 05｜使用 Swift 实现自动移牌、安全收牌与提示"
+    },
+    {
+      "article": "FC06-牌面素材与加工.md",
+      "beforeSha256": "73a972ffd541510be0a31cb116601d3e2f6de2beeea2dab99a70c206c70224e9",
+      "afterSha256": "69ba04f4c9841dbdda2807c63380a881a4577a347ae6a643eeafe3f846fff826",
+      "from": "Swift macOS 开发实战 06｜使用 SVG 与 Node.js 制作 macOS 游戏牌面",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 06｜使用 SVG 与 Node.js 制作 macOS 游戏牌面"
+    },
+    {
+      "article": "FC07-稳定牌桌布局.md",
+      "beforeSha256": "4cc3bbb35687d17eb4c5813c4c7b8293d73962a1728c75a32addb9441f9eac61",
+      "afterSha256": "d721cf8a76f67600b179dcbf62f5f86d6750e8897945d63a35f818ec81c8c5be",
+      "from": "Swift macOS 开发实战 07｜使用 Swift 计算稳定牌桌布局与命中区域",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 07｜使用 Swift 计算稳定牌桌布局与命中区域"
+    },
+    {
+      "article": "FC08-鼠标输入时序.md",
+      "beforeSha256": "c6ae5b6c93de7dd8219e8da09f8d3f1a646e1a176c3bfbf75c66d0bff7b20d85",
+      "afterSha256": "3e207dd51d7bf93bd3c010cc87ecaa20e530624579606c8c41945e8aafb65dfc",
+      "from": "Swift macOS 开发实战 08｜AppKit 鼠标事件处理，解决单击、双击与拖动冲突",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 08｜AppKit 鼠标事件处理，解决单击、双击与拖动冲突"
+    },
+    {
+      "article": "FC09-动画与胜利状态.md",
+      "beforeSha256": "532536a342e442ccd522f3e3734148ab450077227be63d88d31d50a97f3bfd3a",
+      "afterSha256": "5ed90ff57f88e4b145aad1e85f55e7d414f31e428a4c83c4b9687d2a62633009",
+      "from": "Swift macOS 开发实战 09｜SwiftUI 与 AppKit 动画，如何分离显示与游戏状态",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 09｜SwiftUI 与 AppKit 动画，如何分离显示与游戏状态"
+    },
+    {
+      "article": "FC10-撤销重做与事务.md",
+      "beforeSha256": "1e717164379c23e00f72892a0812d88a0226937b5d0ff55beb43063c1abc6062",
+      "afterSha256": "f458278e8a2c2608755e3d47900d4ebdc50620285085d949a5c631b1b7ec0c89",
+      "from": "Swift macOS 开发实战 10｜使用 Swift 实现撤销、重做与历史事务",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 10｜使用 Swift 实现撤销、重做与历史事务"
+    },
+    {
+      "article": "FC11-自动存档与坏档保护.md",
+      "beforeSha256": "95248d15e5ecee6b31e7d64f76cda0ae7f9017e5abbd313676872d0a6e45ecf6",
+      "afterSha256": "79440345da4416ce9d8d3e38a67433d699805d6c6101207c0a46ada7a117a4c7",
+      "from": "Swift macOS 开发实战 11｜使用 Swift Actor 实现自动存档与坏档保护",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 11｜使用 Swift Actor 实现自动存档与坏档保护"
+    },
+    {
+      "article": "FC12-原生设置与声音.md",
+      "beforeSha256": "2705268b7396fee72fb98eb5cf95483e9fcaf4d75ad31134e43ac13b2b1ca123",
+      "afterSha256": "ab729a613af17e809a8805b86953c66163c0d68e41795d400a1c3318cb2e7935",
+      "from": "Swift macOS 开发实战 12｜SwiftUI Settings 与 AVAudioPlayer，管理偏好和声音",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 12｜SwiftUI Settings 与 AVAudioPlayer，管理偏好和声音"
+    },
+    {
+      "article": "FC13-九语言与RTL.md",
+      "beforeSha256": "334416dcc6df9431c831cf28047637b7bcac5ba8db947743ded0b27513180739",
+      "afterSha256": "e2eb5c249f483858de1349b996c621d2ebbbd72aeb45082856088b778c1601d6",
+      "from": "Swift macOS 开发实战 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局"
+    },
+    {
+      "article": "FC14-牌局身份与统计口径.md",
+      "beforeSha256": "71523dfddbae6319a299ce6dc3a28f625502320c10b01194f3fe5c23a9580e33",
+      "afterSha256": "f5b902b27017930c4cffa810ce4d777dd9016f295bfd00be27e2aca66d162cd4",
+      "from": "Swift macOS 开发实战 14｜使用 Swift 建模牌局身份与游戏统计口径",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 14｜使用 Swift 建模牌局身份与游戏统计口径"
+    },
+    {
+      "article": "FC15-统计导入与恢复.md",
+      "beforeSha256": "f919bfb19830994be0eb1a8f12714619499f81aaff8f7b7a53b7f57a7f935226",
+      "afterSha256": "2f29527d733c96e8a1cb1bf08c2b53285e368e182f3660303dced9f49cb73322",
+      "from": "Swift macOS 开发实战 15｜使用 Swift 处理 JSON 统计导入、冲突与恢复",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 15｜使用 Swift 处理 JSON 统计导入、冲突与恢复"
+    },
+    {
+      "article": "FC16-计时自然日与时区.md",
+      "beforeSha256": "8552ee0e8d906afaa83be92e4c102eef6034060f8c4996497137427c7238fe72",
+      "afterSha256": "33622b755560ef574a7633244fd7eec06870c4d28d71f67c49c705755402a6b6",
+      "from": "Swift macOS 开发实战 16｜Swift 游戏计时，处理暂停、自然日与时区",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 16｜Swift 游戏计时，处理暂停、自然日与时区"
+    },
+    {
+      "article": "FC17-游戏验证策略.md",
+      "beforeSha256": "b956aa05d07da944aedf6614b8e4f5959e2e61e04592d563b08c9d52bdee457f",
+      "afterSha256": "50237cd9e77647b57995480b709b7ce191e90fdc2ca15de24b1afa553370790b",
+      "from": "Swift macOS 开发实战 17｜Swift 游戏测试，验证规则、交互与存档边界",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 17｜Swift 游戏测试，验证规则、交互与存档边界"
+    },
+    {
+      "article": "FC18-代码审查与复现.md",
+      "beforeSha256": "e9e7cffdd0763b113baa0a4b6f09f2cc92ff74edcf4fc71e1804c31ff7fed37e",
+      "afterSha256": "3ecc55b8332cb6555c0889c73f29c01623be5789b0beddf34e94417cec32f5c3",
+      "from": "Swift macOS 开发实战 18｜Swift 代码审查，如何复现问题与验证修复",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 18｜Swift 代码审查，如何复现问题与验证修复"
+    },
+    {
+      "article": "FC19-应用打包与发行.md",
+      "beforeSha256": "7f102237e8830d95160980553609f783c0df3178ea00191354ec7ec75e7925f7",
+      "afterSha256": "aa163a0c702514da3ed9114e20ae7a5504e59d97ac6ac97cf271d548f52a133b",
+      "from": "Swift macOS 开发实战 19｜Swift 应用如何打包为 macOS App、DMG 和 ZIP",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 19｜Swift 应用如何打包为 macOS App、DMG 和 ZIP"
+    },
+    {
+      "article": "FC20-项目复盘.md",
+      "beforeSha256": "83591aa00486851bf068f915d0a0220f4802c3e7b8d45e39f450ff71f97ae63d",
+      "afterSha256": "bace03fb47eb30d6de94b1484593022f9fdf8caa2e24f0a37a6e68c9e116a909",
+      "from": "Swift macOS 开发实战 20｜Swift macOS 项目复盘，从规则实现到桌面产品",
+      "to": "Swift macOS 游戏开发实战｜空当接龙 20｜Swift macOS 项目复盘，从规则实现到桌面产品"
+    }
+  ]
+}

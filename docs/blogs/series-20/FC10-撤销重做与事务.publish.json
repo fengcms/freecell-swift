@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC10",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 10｜使用 Swift 实现撤销、重做与历史事务",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 10｜使用 Swift 实现撤销、重做与历史事务",
   "description": "用 Swift 快照与历史游标实现撤销、重做和操作分支。通过自动收牌与撤销后新动作的例子，解释一次玩家决定为何应形成一条历史事务，并讨论存档历史链校验，以及步数、辅助次数和耗时各自不同的统计含义。",
   "tags": [
     "Swift",

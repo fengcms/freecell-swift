@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC13",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局",
   "description": "分析 SwiftUI 与 AppKit 混合应用的九语言切换与 RTL 布局。介绍系统首选语言解析、中文文字体系匹配、英语回退、动态消息参数及原生窗口刷新，并说明阅读方向变化时为何仍须保持牌列身份和游戏规则稳定。",
   "tags": [
     "Swift",

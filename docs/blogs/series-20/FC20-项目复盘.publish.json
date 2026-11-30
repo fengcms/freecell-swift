@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC20",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 20｜Swift macOS 项目复盘，从规则实现到桌面产品",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 20｜Swift macOS 项目复盘，从规则实现到桌面产品",
   "description": "复盘 Swift 空当接龙从规则实现走向桌面产品的过程，回顾输入、布局、历史、存档、统计、多语言与发行中的关键取舍。结合试玩反馈与事实记录，整理哪些边界减少了返工，以及下一个项目值得更早建立的验证方法。",
   "tags": [
     "Swift",

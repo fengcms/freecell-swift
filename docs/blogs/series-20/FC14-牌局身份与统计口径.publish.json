@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC14",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 14｜使用 Swift 建模牌局身份与游戏统计口径",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 14｜使用 Swift 建模牌局身份与游戏统计口径",
   "description": "从胜率和重开等具体场景出发，使用 Swift 区分发牌种子、牌局 UUID 与尝试身份。结合真实统计界面，解释首次有效操作、无辅助资格与重复结算的处理，让每个成绩指标都有明确口径，而非直接累加无法解释的数字。",
   "tags": [
     "Swift",

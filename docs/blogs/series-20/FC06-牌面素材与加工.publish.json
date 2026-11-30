@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC06",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 06｜使用 SVG 与 Node.js 制作 macOS 游戏牌面",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 06｜使用 SVG 与 Node.js 制作 macOS 游戏牌面",
   "description": "围绕 macOS 空当接龙的牌面制作，介绍 SVG 与 Node.js 素材加工流程。结合真实叠牌预览，讨论角标、花色、留白、固定尺寸、身份映射与包内资源，并说明如何保留来源记录，让视觉调整可以重复生成和核对。",
   "tags": [
     "Swift",

@@ -1,7 +1,7 @@
-# Swift macOS 开发实战 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局
+# Swift macOS 游戏开发实战｜空当接龙 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局
 <!-- fc-image:cover -->
 
-![Swift macOS 开发实战 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局，深色技术风封面](images/covers/FC13-cover.png)
+![Swift macOS 游戏开发实战｜空当接龙 13｜SwiftUI 与 AppKit 应用的多语言切换与 RTL 布局，深色技术风封面](images/covers/FC13-cover.png)
 
 <!-- /fc-image -->
 

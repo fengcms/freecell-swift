@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "changes": [
+    {
+      "article": "FC02-SwiftUI与AppKit分工.md",
+      "beforeSha256": "a2b6437923c737b49273dae5ebc7f17465903284c3bbbf257e27a7b461b6576b",
+      "afterSha256": "49644145a60042d09e9142d4ec7e15fc1f3b71605264d9d595cce1b80b6b5e73",
+      "onlyChange": "FC01 retrospective reference linked to confirmed CSDN submission 171612152; images and code unchanged",
+      "replacements": [
+        {
+          "from": "第 01 篇《用 Swift 开发空当接龙，如何定义范围与验收》",
+          "to": "[第 01 篇《用 Swift 开发空当接龙，如何定义范围与验收》](https://blog.csdn.net/FungLeo/article/details/171612152)",
+          "targetId": "FC01"
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC03",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 03｜使用 Swift 实现可复现的洗牌算法",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 03｜使用 Swift 实现可复现的洗牌算法",
   "description": "使用 Swift 实现可复现的空当接龙发牌：从稳定纸牌身份、SplitMix64 随机序列和 Fisher–Yates 洗牌，到拒绝采样与八列分发。说明种子、算法版本和固定样例如何共同保护兼容性，并区分可重放与可解性。",
   "tags": [
     "Swift",

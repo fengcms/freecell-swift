@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC12",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 12｜SwiftUI Settings 与 AVAudioPlayer，管理偏好和声音",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 12｜SwiftUI Settings 与 AVAudioPlayer，管理偏好和声音",
   "description": "结合原生设置截图，介绍 SwiftUI Settings 与 AVAudioPlayer 在 macOS 游戏中的分工。讨论偏好保存、输入手势切换、快捷键和音频生命周期，解释背景音乐与移动音效为何需要独立控制，以及设置如何影响后续操作。",
   "tags": [
     "Swift",

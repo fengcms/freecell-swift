@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC05",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 05｜使用 Swift 实现自动移牌、安全收牌与提示",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 05｜使用 Swift 实现自动移牌、安全收牌与提示",
   "description": "拆解 Swift 空当接龙中的自动选目标、安全收牌和提示三种功能。通过稳定候选顺序、红桃 5 的保守收牌条件与连锁收牌过程，说明合法性、策略和局部评分各自负责什么，并明确启发式提示不能保证牌局必胜。",
   "tags": [
     "Swift",

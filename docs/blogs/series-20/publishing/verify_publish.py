@@ -26,9 +26,32 @@ def verify():
     assert editorial['status']=='complete'
     current={x['article']:x['finalSha256'] for x in editorial['items']}
     assert len(current)==20
+    link_log=ROOT/'publishing/published-link-changes.json'
+    link_changes=json.loads(link_log.read_text())['changes'] if link_log.exists() else []
+    ledger=json.loads((ROOT/'publishing/publication-ledger.json').read_text())
+    published={x['id']:x['url'] for x in ledger['items'] if x['status']=='published' and x.get('url')}
+    title_changes=json.loads((ROOT/'publishing/title-changes.json').read_text())['changes']
+    assert len(title_changes)==20
     for name,sha in baseline.items():
         data=(ROOT/corrections.get(name,name)).read_bytes()
         if name in current:
+            title_change=next(x for x in title_changes if x['article']==name)
+            assert hashlib.sha256(data).hexdigest()==title_change['afterSha256'],f'Unrecorded title changes: {name}'
+            text=data.decode()
+            assert text.startswith('# '+title_change['to']+'\n')
+            data=text.replace(title_change['to'],title_change['from']).encode()
+            assert hashlib.sha256(data).hexdigest()==title_change['beforeSha256']
+            for change in reversed(link_changes):
+                if change['article']!=name:continue
+                assert hashlib.sha256(data).hexdigest()==change['afterSha256'],f'Unrecorded changes: {name}'
+                text=data.decode()
+                for replacement in reversed(change['replacements']):
+                    url=published[replacement['targetId']]
+                    assert replacement['to']=='['+replacement['from']+']('+url+')'
+                    assert text.count(replacement['to'])==1
+                    text=text.replace(replacement['to'],replacement['from'],1)
+                data=text.encode()
+                assert hashlib.sha256(data).hexdigest()==change['beforeSha256'],f'Changes beyond publication links: {name}'
             assert hashlib.sha256(data).hexdigest()==current[name],f'Article changed after editorial review: {name}'
             continue
         if name.endswith('.md'):
@@ -43,6 +66,8 @@ def verify():
         assert set(c)==required,(p,'schema keys')
         assert c['schemaVersion']==2 and c['id']==f'FC{n:02}' and c['platform']=='csdn'
         assert c['title']==s.splitlines()[0][2:] and len(c['title'])<=100
+        assert c['title'].startswith(f'Swift macOS 游戏开发实战｜空当接龙 {n:02}｜')
+        assert next(x for x in ledger['items'] if x['id']==c['id'])['title']==c['title']
         assert 60<=len(c['description'])<=180 and '\n' not in c['description']
         assert 3<=len(c['tags'])<=5 and len(set(c['tags']))==len(c['tags'])
         assert all(isinstance(t,str) and t.strip()==t and t for t in c['tags'])
@@ -65,5 +90,5 @@ def verify():
         assert all(int(x)<n for x in re.findall(r'第 (\d+) 篇',reading))
         result.append(dict(id=c['id'],article=article.name,config=p.name,title=c['title'],descriptionChars=len(c['description']),titleChars=len(c['title']),tags=c['tags'],categoryNames=c['categoryNames'],cover=c['cover'],images=imgs,dimensions=sizes,codeBlocks=code_count,ready=True))
     assert sum(x['codeBlocks'] for x in result)==43
-    return dict(scope='local-only',articles=20,configs=20,covers=20,inlineImages=40,codeBlocks=43,verifiedBaselineFiles=len(baseline),onlyBodyChanges='reviewed editorial merge of 20 articles; code, links and endings preserved; all image bytes unchanged',readyCount=20,remoteVerified=False,items=result)
+    return dict(scope='local-only',articles=20,configs=20,covers=20,inlineImages=40,codeBlocks=43,verifiedBaselineFiles=len(baseline),onlyBodyChanges='reviewed editorial merge of 20 articles; code and endings preserved; publication links and title changes checked against reversible audit; all image bytes unchanged',readyCount=20,remoteVerified=False,items=result)
 if __name__=='__main__':print(json.dumps(verify(),ensure_ascii=False,indent=2))

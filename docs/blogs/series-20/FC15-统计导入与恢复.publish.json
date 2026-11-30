@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "FC15",
   "platform": "csdn",
-  "title": "Swift macOS 开发实战 15｜使用 Swift 处理 JSON 统计导入、冲突与恢复",
+  "title": "Swift macOS 游戏开发实战｜空当接龙 15｜使用 Swift 处理 JSON 统计导入、冲突与恢复",
   "description": "拆解 Swift JSON 统计导入的校验、冲突判断、候选合并与提交过程。说明已结算记录、修订号、当前牌局保护和外部记录转换如何影响导入结果，并分析规范化后的重复导入与牌局、统计两个文件之间的恢复限制。",
   "tags": [
     "Swift",

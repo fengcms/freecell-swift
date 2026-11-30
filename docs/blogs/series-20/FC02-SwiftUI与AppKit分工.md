@@ -1,7 +1,7 @@
-# Swift macOS 开发实战 02｜SwiftUI 与 AppKit 混合开发，如何划分职责
+# Swift macOS 游戏开发实战｜空当接龙 02｜SwiftUI 与 AppKit 混合开发，如何划分职责
 <!-- fc-image:cover -->
 
-![Swift macOS 开发实战 02｜SwiftUI 与 AppKit 混合开发，如何划分职责，深色技术风封面](images/covers/FC02-cover.png)
+![Swift macOS 游戏开发实战｜空当接龙 02｜SwiftUI 与 AppKit 混合开发，如何划分职责，深色技术风封面](images/covers/FC02-cover.png)
 
 <!-- /fc-image -->
 
@@ -153,7 +153,7 @@ func doubleClick(cardID: Int) -> Bool {
 
 **本系列回顾：**
 
-- 第 01 篇《用 Swift 开发空当接龙，如何定义范围与验收》。
+- [第 01 篇《用 Swift 开发空当接龙，如何定义范围与验收》](https://blog.csdn.net/FungLeo/article/details/171612152)。
 
 各位看官，如果本文介绍的SwiftUI 与 AppKit 的职责划分对你有帮助，欢迎点赞、收藏，也欢迎关注我的博客。有什么不同的做法或踩过的坑，欢迎在评论区交流，谢谢大家！
 

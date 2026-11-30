@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "scope": "local-only",
+  "changes": [
+    {
+      "path": "发布准备清单.md",
+      "beforeSha256": "0fbb88de129cc6e8d77a783e4258baa9885a8c16169e9be1bd61130e54cb86e7",
+      "afterSha256": "b4f2038a0d6fc0e3088042f2f5503087c317e9916c59876a15fddd5e47fb98cd"
+    },
+    {
+      "path": "代码摘录核对.json",
+      "beforeSha256": "7bf5064b83d1eca05722cb607707eb0c5a6ffafceeaf46ba89177d0241c1cb41",
+      "afterSha256": "4ba172b6efad69b75d944b347e7488f216ebca29eef49db289b3b61321a7999c"
+    },
+    {
+      "path": "交付与核对记录.md",
+      "beforeSha256": "a76d5cd79945e5823cd01888f0d2b46d6adec5f53b24ce87cef3ae35519f3622",
+      "afterSha256": "7e4888281a64543de5b729dfc983409aa88c1b1d284466be7aebf69919487e65"
+    },
+    {
+      "path": "README.md",
+      "beforeSha256": "549adbac453216f875363ece8e836e8bba977151c7999d4147750748e10cf20b",
+      "afterSha256": "ace30e2c751850c6176fe222ff8be932ac18d813695947a2f57dba2a7a0aba09"
+    }
+  ],
+  "remoteVerified": false,
+  "validation": "passed"
+}
