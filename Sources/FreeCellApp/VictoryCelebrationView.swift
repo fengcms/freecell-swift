@@ -46,7 +46,15 @@ struct VictoryCelebrationView: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .contentShape(Rectangle())
-        .background(VictoryInputMonitor(isActive: true, onPlayAgain: onPlayAgain)
+        .background(VictoryInputMonitor(isActive: !hasStartedNextGame, onPlayAgain: startNextGame)
             .frame(maxWidth: .infinity, maxHeight: .infinity))
+    }
+
+    @State private var hasStartedNextGame = false
+
+    private func startNextGame() {
+        guard !hasStartedNextGame else { return }
+        hasStartedNextGame = true
+        onPlayAgain()
     }
 }

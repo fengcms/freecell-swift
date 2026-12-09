@@ -184,11 +184,14 @@ final class GameSession {
         clearInteraction(); message = "已撤销；计时继续累计。"; persist()
     }
     func redo() {
+        let before = state
         let previous = archive.cursor
         if canRedo { beginStatisticsIfNeeded() }
         archive.redo()
         if archive.cursor != previous { recordStatistics(.redo); playMoveSound() }
-        clearInteraction(); message = state.isWon ? "恭喜，全部牌已归位！" : "已重做。"; settleStatisticsIfWon(); persist()
+        clearInteraction()
+        if !before.isWon && state.isWon { animationRequest = BoardAnimationRequest(id: boardVersion, states: [before, state]) }
+        message = state.isWon ? "恭喜，全部牌已归位！" : "已重做。"; settleStatisticsIfWon(); persist()
     }
     private func clearInteraction() { selection = nil; hintMove = nil; animationRequest = nil; boardVersion += 1 }
 
@@ -226,7 +229,7 @@ final class GameSession {
                 }
             }
             guard let next = steps.last else { return false }
-            let visualSteps = animated ? [state] + steps : steps
+            let visualSteps = (animated || next.isWon) ? [state] + steps : steps
             archive.autoCollect = settings.values.autoCollect
             archive.commit(next, move: move); clearInteraction()
             if visualSteps.count > 1 { animationRequest = BoardAnimationRequest(id: boardVersion, states: visualSteps) }
@@ -256,14 +259,15 @@ final class GameSession {
 
     func collect() {
         guard !paused, !state.isWon else { return }
-        let steps = Rules.safeCollectionSteps(from: state)
+        let before = state
+        let steps = Rules.safeCollectionSteps(from: before)
         guard let next = steps.last, next != state else { message = "目前没有可安全收取的牌。"; return }
         beginStatisticsIfNeeded()
         archive.autoCollect = settings.values.autoCollect
         archive.commit(next, move: nil); clearInteraction()
         recordStatistics(.collect)
         settleStatisticsIfWon()
-        animationRequest = BoardAnimationRequest(id: boardVersion, states: steps)
+        animationRequest = BoardAnimationRequest(id: boardVersion, states: [before] + steps)
         message = state.isWon ? "恭喜，全部牌已归位！" : "已收取安全牌，可一次撤销。"
         playMoveSound(); persist()
     }

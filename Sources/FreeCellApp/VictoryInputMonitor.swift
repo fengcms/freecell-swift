@@ -28,10 +28,12 @@ struct VictoryInputMonitor: NSViewRepresentable {
     final class Coordinator {
         private weak var view: NSView?
         private var isActive = false
+        private var didTrigger = false
         private var action: (() -> Void)?
         private var monitor: Any?
 
         func update(isActive: Bool, view: NSView, action: @escaping () -> Void) {
+            if isActive && !self.isActive { didTrigger = false }
             self.isActive = isActive
             self.view = view
             self.action = action
@@ -46,9 +48,10 @@ struct VictoryInputMonitor: NSViewRepresentable {
                 guard isRightClick || isSpace else { return event }
                 let eventWindowNumber = event.window?.windowNumber
                 let handled = MainActor.assumeIsolated {
-                    guard let self, self.isActive,
+                    guard let self, self.isActive, !self.didTrigger,
                           let window = self.view?.window,
                           window.windowNumber == eventWindowNumber else { return false }
+                    self.didTrigger = true
                     self.action?()
                     return true
                 }

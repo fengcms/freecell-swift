@@ -18,11 +18,13 @@ struct GameBoard: NSViewRepresentable {
     let onDoubleClick: (Int) -> Bool
     let onMove: (Int, Location) -> Bool
     let onCancel: () -> Void
+    let onVictoryAnimationFinished: () -> Void
 
     func makeNSView(context: Context) -> BoardSurface { BoardSurface() }
     func updateNSView(_ view: BoardSurface, context: Context) {
         view.onCardClick = onCardClick; view.onEmptyClick = onEmptyClick
         view.onDoubleClick = onDoubleClick; view.onMove = onMove; view.onCancel = onCancel
+        view.onVictoryAnimationFinished = onVictoryAnimationFinished
         view.update(state: state, selection: selection, hint: hint, version: version, animationRequest: animationRequest, enabled: enabled, reduceMotion: reduceMotion, animationSpeed: animationSpeed, automaticMoveGesture: automaticMoveGesture)
     }
     static func dismantleNSView(_ view: BoardSurface, coordinator: ()) { view.cancelInteraction() }
@@ -36,6 +38,7 @@ final class BoardSurface: NSView {
     var onDoubleClick: ((Int) -> Bool)?
     var onMove: ((Int, Location) -> Bool)?
     var onCancel: (() -> Void)?
+    var onVictoryAnimationFinished: (() -> Void)?
 
     private var state: GameState?
     private var selection: Int?
@@ -97,7 +100,7 @@ final class BoardSurface: NSView {
     func update(state: GameState, selection: Int?, hint: Move?, version: Int,
                 animationRequest: BoardAnimationRequest?, enabled: Bool, reduceMotion: Bool, animationSpeed: AnimationSpeed, automaticMoveGesture: AutomaticMoveGesture) {
         let wonNow = state.isWon && self.state?.isWon != true
-        if self.version != version || !enabled || self.animationSpeed != animationSpeed || self.automaticMoveGesture != automaticMoveGesture { cancelInteraction() }
+        if self.version != version || self.enabled != enabled || self.animationSpeed != animationSpeed || self.automaticMoveGesture != automaticMoveGesture { cancelInteraction() }
         let oldFocus = focusedIndex.flatMap { items.indices.contains($0) ? items[$0] : nil }
         let previousState = self.state
         let changed = self.state != state
@@ -116,12 +119,19 @@ final class BoardSurface: NSView {
         }
         if let request = animationRequest, request.id != lastAnimationID {
             lastAnimationID = request.id
-            if enabled && !self.reduceMotion {
+            if (enabled || wonNow) && !self.reduceMotion {
                 let sequence = BoardMotionSequence(states: request.states, speed: animationSpeed)
-                if !sequence.steps.isEmpty { startMotion(sequence, celebrate: wonNow) }
+                if !sequence.steps.isEmpty {
+                    startMotion(sequence, celebrate: wonNow)
+                } else if wonNow {
+                    startVictory(); notifyVictoryAnimationFinished()
+                }
+            } else if wonNow {
+                startVictory(); notifyVictoryAnimationFinished()
             }
+        } else if wonNow {
+            startVictory(); notifyVictoryAnimationFinished()
         }
-        if wonNow && motion == nil && enabled { startVictory() }
         if self.reduceMotion { stopMotion(); stopVictory() }
         needsDisplay = true
         refreshAccessibility()
@@ -411,7 +421,10 @@ final class BoardSurface: NSView {
                     let celebrate = self.pendingVictory
                     self.motion = nil; self.motionTask = nil; self.pendingVictory = false
                     self.refreshAccessibility()
-                    if celebrate && self.state?.isWon == true { self.startVictory() }
+                    if celebrate && self.state?.isWon == true {
+                        self.startVictory()
+                        self.notifyVictoryAnimationFinished()
+                    }
                     return
                 }
             }
@@ -436,6 +449,12 @@ final class BoardSurface: NSView {
     }
     private func stopVictory() {
         victoryTask?.cancel(); victoryTask = nil; victoryStart = nil
+    }
+    private func notifyVictoryAnimationFinished() {
+        DispatchQueue.main.async { [weak self] in
+            guard let self, self.state?.isWon == true else { return }
+            self.onVictoryAnimationFinished?()
+        }
     }
     private func drawVictory() {
         guard let start = victoryStart, !reduceMotion else { return }

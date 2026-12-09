@@ -8,6 +8,7 @@ struct GameView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var showRules = false
     @State private var showDeal = false
+    @State private var showVictoryPanel = false
     @State private var seedInput = ""
     @State private var seedError = ""
     private let timer = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
@@ -26,20 +27,27 @@ struct GameView: View {
                       onEmptyClick: { session.clickEmpty($0) },
                       onDoubleClick: { session.doubleClick(cardID: $0) },
                       onMove: { session.move(cardID: $0, to: $1) },
-                      onCancel: { session.cancelSelection() })
+                      onCancel: { session.cancelSelection() },
+                      onVictoryAnimationFinished: {
+                          guard session.state.isWon else { return }
+                          showVictoryPanel = true
+                      })
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .opacity(session.paused ? 0.12 : 1)
                 .accessibilityHidden(session.paused)
                 .overlay {
-                    if session.state.isWon && !session.paused {
+                    if showVictoryPanel && session.state.isWon && !session.paused {
                         VictoryCelebrationView(moves: session.moves, elapsed: session.elapsed,
                                                record: session.statisticsRecordNotice,
                                                animationsDisabled: animationsDisabled,
-                                               onPlayAgain: { session.newGame() })
+                                               onPlayAgain: {
+                                                   guard session.state.isWon else { return }
+                                                   session.newGame()
+                                               })
                         .transition(animationsDisabled ? .opacity : .scale(scale: 0.92).combined(with: .opacity))
                     }
                 }
-                .animation(animationsDisabled ? nil : .spring(duration: 0.45 * session.settings.values.animationSpeed.durationMultiplier), value: session.state.isWon)
+                .animation(animationsDisabled ? nil : .spring(duration: 0.45 * session.settings.values.animationSpeed.durationMultiplier), value: showVictoryPanel)
                 .overlay {
                     if session.paused {
                         VStack(spacing: 16) {
@@ -56,6 +64,10 @@ struct GameView: View {
         .preferredColorScheme(.dark)
         .background(NativeWindowConfiguration())
         .onReceive(timer) { _ in session.tick() }
+        .onAppear { if session.state.isWon { showVictoryPanel = true } }
+        .onChange(of: session.state.isWon) { _, isWon in
+            if !isWon { showVictoryPanel = false }
+        }
         .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in session.setActive(true) }
         .onReceive(NotificationCenter.default.publisher(for: NSApplication.willResignActiveNotification)) { _ in session.setActive(false) }
         .onReceive(NotificationCenter.default.publisher(for: .freeCellCommand)) { notification in
